@@ -1,0 +1,14 @@
+---
+sidebar_position: 2
+title: LaTeX page 撰寫和設定指南
+description: ''
+---
+
+因為直接在 docusaurus 裡裝 LaTeX 編譯器太大了，目前的實踐方案如下
+通過 `LaTeXML` 將 $\LaTeX$ 轉換成 `html`
+然後使用將該 `html` 放到你想要放的目錄
+在本專案根目錄(或者子目錄)執行 `npm run latexml-clean <該html的路徑>`
+然後就會產出
+- `./index-clean.html`
+- `./index.mdx`
+
