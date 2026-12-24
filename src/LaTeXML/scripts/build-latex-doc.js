@@ -63,6 +63,7 @@ toc_max_heading_level: 3
 
 import '/src/LaTeXML/ar5iv.css';
 import '/src/LaTeXML/ar5iv-fonts.css';
+import '/src/LaTeXML/custom.css';
 import htmlContent from '!!raw-loader!./${cleanHtmlName}';
 
 export const toc = ${JSON.stringify(toc, null, 2)};

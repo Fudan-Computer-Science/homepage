@@ -1,0 +1,54 @@
+/* 還原 LaTeXML 表格的上下左右框線 */
+.ltx_tabular {
+  border-collapse: collapse;
+  margin: 1.5rem auto;
+}
+
+.ltx_tabular th,
+.ltx_tabular td {
+  padding: 0.5rem 1rem;
+  border: none; /* 先清除 Docusaurus 預設框線 */
+}
+
+/* 對應 LaTeX 的 \hline 與 | 框線 */
+.ltx_border_t {
+  border-top: 1px solid var(--ifm-color-emphasis-600) !important;
+}
+.ltx_border_b {
+  border-bottom: 1px solid var(--ifm-color-emphasis-600) !important;
+}
+.ltx_border_l {
+  border-left: 1px solid var(--ifm-color-emphasis-600) !important;
+}
+.ltx_border_r {
+  border-right: 1px solid var(--ifm-color-emphasis-600) !important;
+}
+.ltx_border_rr {
+  border-right: 3px double var(--ifm-color-emphasis-600) !important;
+}
+
+.ltx_section,
+.ltx_subsection {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+/* 修正 LaTeXML SVG 在 Docusaurus 中文字超出圖形的問題 */
+svg.ltx_picture,
+.ltx_picture svg {
+  max-width: 100% !important;
+  height: auto;
+  overflow: visible; /* 避免邊緣文字被硬生生切掉 */
+}
+
+/* 強制還原 SVG 內部 HTML 文字區塊（foreignObject）的字體與行高 */
+.ltx_picture foreignObject,
+.ltx_picture foreignObject div,
+.ltx_picture foreignObject span,
+.ltx_picture foreignObject p {
+  line-height: 1.15 !important; /* 覆蓋 Docusaurus 預設的 1.65 超大行高 */
+  font-size: 12px !important;   /* 鎖定基礎字級，避免被 Docusaurus 的 16px 放大 */
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: content-box !important;
+}
+
