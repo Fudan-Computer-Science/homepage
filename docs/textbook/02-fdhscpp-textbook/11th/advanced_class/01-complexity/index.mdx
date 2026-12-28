@@ -1,0 +1,87 @@
+---
+title: "複雜度"
+toc_min_heading_level: 2
+toc_max_heading_level: 3
+---
+
+import '/src/LaTeXML/ar5iv-fonts.css';
+import '/src/LaTeXML/scoped-ar5iv.css';
+import htmlContent from '!!raw-loader!./index-clean.html';
+import CodeBlock from '@theme/CodeBlock';
+import parse from 'html-react-parser';
+
+export const toc = [
+  {
+    "value": "1 複雜度",
+    "id": "S1",
+    "level": 2
+  },
+  {
+    "value": "1.1 預備知識",
+    "id": "S1.SS1",
+    "level": 3
+  },
+  {
+    "value": "1.2 定義和、如何計算",
+    "id": "S1.SS2",
+    "level": 3
+  },
+  {
+    "value": "2 結尾",
+    "id": "S2",
+    "level": 2
+  }
+];
+
+{/* Node.js 提取的程式碼資料庫 */}
+export const codeBlocks = [
+  {
+    "lang": "cpp",
+    "code": "sum := 0\nfor i in range[ 1, N ] :\n    for j in range[ 1, N ] :\n        sum := sum + i*j;"
+  },
+  {
+    "lang": "cpp",
+    "code": "long long sum = 0;\nfor( int i = 1; i <= N; ++i)\n    for( int j = 1; j <= N; ++j)\n        sum += i*j;"
+  },
+  {
+    "lang": "cpp",
+    "code": "dp[ N+1 ];\ndp[ 0 ] := 1;\ndp[ 1 ] := 1;\nfor i in range[ 2, N ] :\n    dp[ i ] := dp[ i-1 ] + dp[ i-2 ];"
+  },
+  {
+    "lang": "cpp",
+    "code": "long long dp[ N+1 ];\ndp[ 0 ] = dp[ 1 ] = 1;\nfor( int i = 2; i <= N; ++i)\n    dp[ i ] = dp[ i-1 ] + dp[ i-2 ];"
+  },
+  {
+    "lang": "cpp",
+    "code": "Func pow( a, b) :\n    // a, b < 2^30\n    // a^b\n    ans := 1\n    res := a\n    for binary_idx in range[ 0, 30 ] :\n\n        if b & 2^binary_idx :\n            ans := ans * res\n        res := res * res\n    retunr ans;"
+  },
+  {
+    "lang": "cpp",
+    "code": "long long  pow( int a, int b)  {\n    long long ans = 1, res = a;\n    for( int binary_idx = 0; binary_idx <= 30; binary_idx++) {\n        if( b & (1<<binary_idx) )\n            ans *= res;\n\n        res *= res;\n    }\n    return ans;\n}"
+  },
+  {
+    "lang": "cpp",
+    "code": "ar[ N+1 ]\nar[ 0 ] := 0\nfor i in range[1, N] :\n    ar[ i ] := pow( i, i+1 )"
+  },
+  {
+    "lang": "cpp",
+    "code": "long long ar[ N+1 ];\nar[ 0 ] = 0;\nfor( int i = 1; i <= N; ++i)\n    ar[ i ] = pow( i, i+1 );"
+  }
+];
+
+export const parseOptions = {
+  replace: (domNode) => {
+    if (domNode.attribs && domNode.attribs.class === 'docusaurus-code-block') {
+      const idx = parseInt(domNode.attribs['data-index'], 10);
+      const block = codeBlocks[idx];
+      if (block) {
+        // 動態返回 Docusaurus 原生程式碼區塊
+        return <CodeBlock language={block.lang}>{block.code}</CodeBlock>;
+      }
+    }
+  }
+};
+
+<article className="ltx_document">
+  {parse(htmlContent, parseOptions)}
+</article>

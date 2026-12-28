@@ -1,0 +1,95 @@
+---
+sidebar_position: 0
+title: "競程觀念"
+toc_min_heading_level: 2
+toc_max_heading_level: 3
+---
+
+
+import '/src/LaTeXML/scoped-ar5iv.css';
+import '/src/LaTeXML/ar5iv-fonts.css';
+import htmlContent from '!!raw-loader!./index-clean.html';
+
+export const toc = [
+  {
+    "value": "1 賽制介紹",
+    "id": "S1",
+    "level": 2
+  },
+  {
+    "value": "2 需掌握的知識",
+    "id": "S2",
+    "level": 2
+  },
+  {
+    "value": "2.1 APCS",
+    "id": "S2.SS1",
+    "level": 3
+  },
+  {
+    "value": "2.2 IOI/TOI",
+    "id": "S2.SS2",
+    "level": 3
+  },
+  {
+    "value": "3 團體必賽的工作分配",
+    "id": "S3",
+    "level": 2
+  },
+  {
+    "value": "3.1 打code",
+    "id": "S3.SS1",
+    "level": 3
+  },
+  {
+    "value": "3.2 算數學",
+    "id": "S3.SS2",
+    "level": 3
+  },
+  {
+    "value": "3.3 通靈",
+    "id": "S3.SS3",
+    "level": 3
+  },
+  {
+    "value": "4 如何debug",
+    "id": "S4",
+    "level": 2
+  },
+  {
+    "value": "4.1 黃色鴨鴨法",
+    "id": "S4.SS1",
+    "level": 3
+  },
+  {
+    "value": "4.2 追蹤變數",
+    "id": "S4.SS2",
+    "level": 3
+  },
+  {
+    "value": "5 引用文章",
+    "id": "S5",
+    "level": 2
+  }
+];
+
+<article 
+  className="ltx_document" 
+  dangerouslySetInnerHTML={{ __html: htmlContent }} 
+/>
+
+
+
+
+import textbookUrl from './cp_concept.pdf';
+
+https://drive.google.com/drive/folders/1Hlamsi766308LxxTbpirUV6QYh0mwSf3
+
+<div style={{ display: 'flex', gap: '16px', marginBottom: '12px' }}>
+  <a href={textbookUrl} download>
+    請點此下載講義
+  </a>
+  <a href={textbookUrl} target="_blank" rel="noopener noreferrer">
+    全螢幕模式
+  </a>
+</div>

@@ -1,0 +1,117 @@
+
+
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">進階教學組
+</span></span></div>
+
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:140:1-0:140:11"></div>
+
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:143:1-0:143:11"></div>
+<section id="S1" class="ltx_section" data-sourcepos="0:144:1-0:144:16">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:144:1-0:144:16"><span class="ltx_tag ltx_tag_section">1 </span>複雜度 </h2>
+
+<div id="S1.p1" class="ltx_para" data-sourcepos="0:146:2-0:146:2">
+<p id="S1.p1.1" class="ltx_p" data-sourcepos="0:146:2-0:146:2">複雜度是一個可以讓你估計在執行一個程式的時候電腦大約需要執行幾次，
+是一個可以評估演算法好壞的問題。</p>
+</div>
+<section id="S1.SS1" class="ltx_subsection" data-sourcepos="0:149:1-0:149:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:149:1-0:149:21"><span class="ltx_tag ltx_tag_subsection">1.1 </span>預備知識 </h3>
+
+<div id="S1.SS1.p1" class="ltx_para" data-sourcepos="0:150:1-0:155:16">
+<ol id="S1.I1" class="ltx_enumerate" data-sourcepos="0:150:1-0:155:16">
+<li id="S1.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:151:12-0:151:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S1.I1.i1.p1" class="ltx_para" data-sourcepos="0:151:12-0:151:12">
+<p id="S1.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:151:12-0:151:12">指數 <math id="S1.I1.i1.p1.m1" class="ltx_Math" data-sourcepos="0:151:16-0:151:19" alttext="2^{x}" display="inline" intent=":literal"><msup><mn>2</mn><mi>x</mi></msup></math></p>
+</div></li>
+<li id="S1.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:152:12-0:152:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S1.I1.i2.p1" class="ltx_para" data-sourcepos="0:152:12-0:152:12">
+<p id="S1.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:152:12-0:152:12">對數 <math id="S1.I1.i2.p1.m1" class="ltx_Math" data-sourcepos="0:152:16-0:152:38" alttext="logx\implies log_{2}x" display="inline" intent=":literal"><mrow><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>x</mi></mrow><mo stretchy="false">⟹</mo><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><msub><mi>g</mi><mn>2</mn></msub><mo>⁢</mo><mi>x</mi></mrow></mrow></math></p>
+</div></li>
+<li id="S1.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:153:12-0:153:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S1.I1.i3.p1" class="ltx_para" data-sourcepos="0:153:12-0:153:12">
+<p id="S1.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:153:12-0:153:12">多項式 <math id="S1.I1.i3.p1.m1" class="ltx_Math" data-sourcepos="0:153:17-0:153:28" alttext="x^{2}+x+3" display="inline" intent=":literal"><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>+</mo><mn>3</mn></mrow></math></p>
+</div></li>
+<li id="S1.I1.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:154:12-0:154:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S1.I1.i4.p1" class="ltx_para" data-sourcepos="0:154:12-0:154:12">
+<p id="S1.I1.i4.p1.1" class="ltx_p" data-sourcepos="0:154:12-0:154:12">非多項式 <math id="S1.I1.i4.p1.m1" class="ltx_Math" data-sourcepos="0:154:18-0:154:27" alttext="x!,2^{x}" display="inline" intent=":literal"><mrow><mrow><mi>x</mi><mo>!</mo></mrow><mo>,</mo><msup><mn>2</mn><mi>x</mi></msup></mrow></math></p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S1.SS2" class="ltx_subsection" data-sourcepos="0:157:1-0:157:24">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:157:1-0:157:24"><span class="ltx_tag ltx_tag_subsection">1.2 </span>定義和、如何計算 </h3>
+
+<section id="S1.SS2.SSS1" class="ltx_subsubsection" data-sourcepos="0:158:1-0:158:21">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:158:1-0:158:21"><span class="ltx_tag ltx_tag_subsubsection">1.2.1 </span>定義 </h4>
+
+<div id="S1.SS2.SSS1.p1" class="ltx_para" data-sourcepos="0:159:2-0:159:2">
+<p id="S1.SS2.SSS1.p1.1" class="ltx_p" data-sourcepos="0:159:2-0:159:2">複雜度(<math id="S1.SS2.SSS1.p1.m1" class="ltx_Math" data-sourcepos="0:159:7-0:159:8" alttext="O" display="inline" intent=":literal"><mi>O</mi></math>)的定義如下，
+對於一個演算法，如果他需要計算<math id="S1.SS2.SSS1.p1.m2" class="ltx_Math" data-sourcepos="0:160:18-0:160:22" alttext="T(N)" display="inline" intent=":literal"><mrow><mi>T</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></math>，
+如果有一個<math id="S1.SS2.SSS1.p1.m3" class="ltx_Math" data-sourcepos="0:161:8-0:161:12" alttext="G(N)" display="inline" intent=":literal"><mrow><mi>G</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></math>可以滿足，<math id="S1.SS2.SSS1.p1.m4" class="ltx_Math" data-sourcepos="0:161:19-0:161:41" alttext="T(N)\leq\alpha G(N)" display="inline" intent=":literal"><mrow><mrow><mi>T</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow><mo>≤</mo><mrow><mi>α</mi><mo>⁢</mo><mi>G</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></mrow></math>，
+<math id="S1.SS2.SSS1.p1.m5" class="ltx_Math" data-sourcepos="0:162:8-0:162:9" alttext="\alpha" display="inline" intent=":literal"><mi>α</mi></math>為常數，
+在<math id="S1.SS2.SSS1.p1.m6" class="ltx_Math" data-sourcepos="0:163:4-0:163:5" alttext="N" display="inline" intent=":literal"><mi>N</mi></math>趨近於無限大的時候成立，
+則我們可以稱這個<math id="S1.SS2.SSS1.p1.m7" class="ltx_Math" data-sourcepos="0:164:11-0:164:38" alttext="T(N)\in(\mbox{屬於})O(G(N))" display="inline" intent=":literal"><mrow><mrow><mi>T</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow><mo>∈</mo><mrow><mrow><mo stretchy="false">(</mo><mtext>屬於</mtext><mo stretchy="false">)</mo></mrow><mo>⁢</mo><mi>O</mi><mo>⁢</mo><mrow><mo stretchy="false">(</mo><mrow><mi>G</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow></math></p>
+</div>
+<div id="S1.SS2.SSS1.p2" class="ltx_para" data-sourcepos="0:166:2-0:166:2">
+<p id="S1.SS2.SSS1.p2.1" class="ltx_p" data-sourcepos="0:166:2-0:166:2">間單一點的來說，
+如果一個演算法<math id="S1.SS2.SSS1.p2.m1" class="ltx_Math" data-sourcepos="0:167:10-0:167:14" alttext="g(N)" display="inline" intent=":literal"><mrow><mi>g</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></math>在大小為<math id="S1.SS2.SSS1.p2.m2" class="ltx_Math" data-sourcepos="0:167:20-0:167:21" alttext="N" display="inline" intent=":literal"><mi>N</mi></math>的時候需要計算<math id="S1.SS2.SSS1.p2.m3" class="ltx_Math" data-sourcepos="0:167:30-0:167:49" alttext="g(N)=N^{2}+3N+3" display="inline" intent=":literal"><mrow><mrow><mi>g</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><msup><mi>N</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>N</mi></mrow><mo>+</mo><mn>3</mn></mrow></mrow></math>次
+那麼我們可以說這個算法的複雜度為<math id="S1.SS2.SSS1.p2.m4" class="ltx_Math" data-sourcepos="0:168:19-0:168:25" alttext="O(N^{2})" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mi>N</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow></math>，
+在多一個例子，如果一個演算法<math id="S1.SS2.SSS1.p2.m5" class="ltx_Math" data-sourcepos="0:169:17-0:169:21" alttext="t(N)" display="inline" intent=":literal"><mrow><mi>t</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></math>在大小為<math id="S1.SS2.SSS1.p2.m6" class="ltx_Math" data-sourcepos="0:169:27-0:169:28" alttext="N" display="inline" intent=":literal"><mi>N</mi></math>的時候需要計算<math id="S1.SS2.SSS1.p2.m7" class="ltx_Math" data-sourcepos="0:169:37-0:169:66" alttext="t(N)=N^{2}logN+N^{2}+3N+2" display="inline" intent=":literal"><mrow><mrow><mi>t</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow><mo>=</mo><mrow><mrow><msup><mi>N</mi><mn>2</mn></msup><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>N</mi></mrow><mo>+</mo><msup><mi>N</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>N</mi></mrow><mo>+</mo><mn>2</mn></mrow></mrow></math>次，
+則我們可以說這個演算法的複雜度為<math id="S1.SS2.SSS1.p2.m8" class="ltx_Math" data-sourcepos="0:170:19-0:170:31" alttext="O(N^{2}logN)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><msup><mi>N</mi><mn>2</mn></msup><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>N</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div>
+<div id="S1.SS2.SSS1.p3" class="ltx_para" data-sourcepos="0:172:2-0:172:2">
+<p id="S1.SS2.SSS1.p3.1" class="ltx_p" data-sourcepos="0:172:2-0:172:2">有沒有發現什麼特性呢?</p>
+</div>
+<div id="S1.SS2.SSS1.p4" class="ltx_para" data-sourcepos="0:174:2-0:174:2">
+<p id="S1.SS2.SSS1.p4.1" class="ltx_p" data-sourcepos="0:174:2-0:174:2">你可以發現我們大多數時候其實只要取最大的那一個就可以了，
+現在讓我們來看一些code，
+計算一下他的時間複雜度。</p>
+</div>
+<div id="S1.SS2.SSS1.p5" class="ltx_para" data-sourcepos="0:183:1-0:183:17">
+<div class="docusaurus-code-block" data-index="0"></div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:184:1-0:184:11"></div>
+<div class="docusaurus-code-block" data-index="1"></div>
+<br class="ltx_break" data-sourcepos="0:192:1-0:192:2">
+</div>
+<div id="S1.SS2.SSS1.p6" class="ltx_para" data-sourcepos="0:199:1-0:199:17">
+<div class="docusaurus-code-block" data-index="2"></div>
+<div class="docusaurus-code-block" data-index="3"></div>
+</div>
+<div id="S1.SS2.SSS1.p7" class="ltx_para" data-sourcepos="0:223:1-0:223:17">
+<div class="docusaurus-code-block" data-index="4"></div>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:225:1-0:225:11"></div>
+<div id="S1.SS2.SSS1.p8" class="ltx_para" data-sourcepos="0:237:1-0:237:17">
+<div class="docusaurus-code-block" data-index="5"></div>
+</div>
+<div id="S1.SS2.SSS1.p9" class="ltx_para" data-sourcepos="0:239:2-0:239:2">
+<p id="S1.SS2.SSS1.p9.1" class="ltx_p" data-sourcepos="0:239:2-0:239:2">這是一個快速冪的虛擬碼，
+其中<math id="S1.SS2.SSS1.p9.m1" class="ltx_Math" data-sourcepos="0:240:17-0:240:47" alttext="\displaystyle res=a^{2^{binary\_idx}}" display="inline" intent=":literal"><mrow><mrow><mi>r</mi><mo>⁢</mo><mi>e</mi><mo>⁢</mo><mi>s</mi></mrow><mo>=</mo><msup><mi>a</mi><msup><mn>2</mn><mrow><mi>b</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>n</mi><mo>⁢</mo><mi>a</mi><mo>⁢</mo><mi>r</mi><mo>⁢</mo><mi>y</mi><mo>⁢</mo><mi mathvariant="normal">_</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>d</mi><mo>⁢</mo><mi>x</mi></mrow></msup></msup></mrow></math>
+可以發現他的複雜度是<math id="S1.SS2.SSS1.p9.m2" class="ltx_Math" data-sourcepos="0:241:13-0:241:21" alttext="O(logN)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>N</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math>，其中<math id="S1.SS2.SSS1.p9.m3" class="ltx_Math" data-sourcepos="0:241:26-0:241:27" alttext="N" display="inline" intent=":literal"><mi>N</mi></math>是<math id="S1.SS2.SSS1.p9.m4" class="ltx_Math" data-sourcepos="0:241:30-0:241:31" alttext="b" display="inline" intent=":literal"><mi>b</mi></math>的最大值，
+如果<math id="S1.SS2.SSS1.p9.m5" class="ltx_Math" data-sourcepos="0:242:5-0:242:16" alttext="b=2^{100}" display="inline" intent=":literal"><mrow><mi>b</mi><mo>=</mo><msup><mn>2</mn><mn>100</mn></msup></mrow></math>次方那他就需要執行<math id="S1.SS2.SSS1.p9.m6" class="ltx_Math" data-sourcepos="0:242:27-0:242:30" alttext="100" display="inline" intent=":literal"><mn>100</mn></math>次</p>
+</div>
+<div id="S1.SS2.SSS1.p10" class="ltx_para" data-sourcepos="0:244:2-0:244:2">
+<p id="S1.SS2.SSS1.p10.1" class="ltx_p" data-sourcepos="0:244:2-0:244:2">接下來我們來看最後一個程式碼
+接續剛剛的<math id="S1.SS2.SSS1.p10.m1" class="ltx_Math" data-sourcepos="0:245:8-0:245:16" alttext="Function" display="inline" intent=":literal"><mrow><mi>F</mi><mo>⁢</mo><mi>u</mi><mo>⁢</mo><mi>n</mi><mo>⁢</mo><mi>c</mi><mo>⁢</mo><mi>t</mi><mo>⁢</mo><mi>i</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>n</mi></mrow></math></p>
+</div>
+<div id="S1.SS2.SSS1.p11" class="ltx_para" data-sourcepos="0:252:1-0:252:17">
+<div class="docusaurus-code-block" data-index="6"></div>
+<div class="docusaurus-code-block" data-index="7"></div>
+</div>
+<div id="S1.SS2.SSS1.p12" class="ltx_para" data-sourcepos="0:261:2-0:261:2">
+<p id="S1.SS2.SSS1.p12.1" class="ltx_p" data-sourcepos="0:261:2-0:261:2">他的複雜度是多少呢?
+<math id="S1.SS2.SSS1.p12.m1" class="ltx_Math" data-sourcepos="0:262:3-0:262:7" alttext="O(N)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></math>、<math id="S1.SS2.SSS1.p12.m2" class="ltx_Math" data-sourcepos="0:262:10-0:262:18" alttext="O(NlogN)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>N</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>N</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div>
+</section>
+</section>
+</section>
+<section id="S2" class="ltx_section" data-sourcepos="0:265:1-0:265:13">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:265:1-0:265:13"><span class="ltx_tag ltx_tag_section">2 </span>結尾</h2>
+
+<div id="S2.p1" class="ltx_para" data-sourcepos="0:266:2-0:266:2">
+<p id="S2.p1.1" class="ltx_p" data-sourcepos="0:266:2-0:266:2">大部分的電腦一秒可以跑<math id="S2.p1.m1" class="ltx_Math" data-sourcepos="0:266:14-0:266:26" alttext="3\times 10^{8}" display="inline" intent=":literal"><mrow><mn>3</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow></math>次，
+不過因為通常需要預留給常數<math id="S2.p1.m2" class="ltx_Math" data-sourcepos="0:267:21-0:267:22" alttext="\alpha" display="inline" intent=":literal"><mi>α</mi></math>空間，
+所以我們通常抓<math id="S2.p1.m3" class="ltx_Math" data-sourcepos="0:268:10-0:268:24" alttext="5\times 10^{7}" display="inline" intent=":literal"><mrow><mn>5</mn><mo lspace="0.222em" rspace="0.222em">×</mo><msup><mn>10</mn><mn>7</mn></msup></mrow></math>到<math id="S2.p1.m4" class="ltx_Math" data-sourcepos="0:268:27-0:268:31" alttext="10^{8}" display="inline" intent=":literal"><msup><mn>10</mn><mn>8</mn></msup></math>間。</p>
+</div>
+</section>
