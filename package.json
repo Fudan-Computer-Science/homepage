@@ -28,6 +28,7 @@
     "clsx": "^2.0.0",
     "docusaurus": "^1.14.7",
     "framer-motion": "^12.16.0",
+    "html-react-parser": "^6.1.15",
     "js-yaml-loader": "^1.2.2",
     "prism-react-renderer": "^2.3.0",
     "raw-loader": "^4.0.2",

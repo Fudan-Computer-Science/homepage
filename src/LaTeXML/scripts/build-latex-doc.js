@@ -70,7 +70,6 @@ function scopeCss(css, from) {
   return root.toString();
 }
 
-// 0. 自動產生樣式隔離的 scoped-ar5iv.css（適配 ar5iv 的 @layer 與 Docusaurus 深色模式）
 function buildScopedCss() {
   const latexDir = path.resolve('src/LaTeXML');
   const scopedCssPath = path.join(latexDir, 'scoped-ar5iv.css');
@@ -99,7 +98,6 @@ const args = process.argv.slice(2);
 const isCssOnly = args.includes('--css-only') || args.includes('-c');
 const inputPath = args.find((arg) => !arg.startsWith('-'));
 
-// 每次執行都會先更新 CSS；若帶有 --css-only 或 -c 則直接結束
 buildScopedCss();
 
 if (isCssOnly) {
@@ -108,9 +106,6 @@ if (isCssOnly) {
 
 if (!inputPath) {
   console.error('❌ 請輸入 HTML 檔案路徑，或使用 --css-only 只重新生成 CSS！');
-  console.error('用法範例:');
-  console.error('  node build-latex-doc.js ./docs/my-notes/index.html');
-  console.error('  node build-latex-doc.js --css-only');
   process.exit(1);
 }
 
@@ -154,10 +149,39 @@ $('section[id]').each((_, sectionEl) => {
   }
 });
 
+// 5.5 處理 LaTeXML 程式碼區塊：解碼 Base64 並替換為自訂佔位符
+const extractedCodeBlocks = [];
+$('.ltx_listing').each((i, el) => {
+  const $el = $(el);
+  const $a = $el.find('a[href^="data:text/plain;base64,"]');
+  
+  if ($a.length > 0) {
+    // 解析出純文字程式碼
+    const base64Data = $a.attr('href').split(',')[1];
+    const rawCode = Buffer.from(base64Data, 'base64').toString('utf8');
+    
+    // 從 class 判斷語言類型 (例如 ltx_lst_language_C)
+    let lang = 'text';
+    const className = $el.attr('class') || '';
+    const langMatch = className.match(/ltx_lst_language_([a-zA-Z0-9]+)/i);
+    if (langMatch) {
+      lang = langMatch[1].toLowerCase();
+      if (lang === 'c' || lang === 'c++') lang = 'cpp';
+    }
+
+    // 將資料存入陣列，供 MDX 直接讀取
+    extractedCodeBlocks.push({ lang, code: rawCode });
+
+    // 在 HTML 中留下一個乾淨的 div 作為替換的目標
+    $el.replaceWith(`<div class="docusaurus-code-block" data-index="${i}"></div>`);
+  }
+});
+
 // 6. 擷取 <article> 內容並寫入檔案
 const cleanHtml = $('article.ltx_document').html() || $('body').html() || '';
 fs.writeFileSync(cleanHtmlPath, cleanHtml);
 
+// 利用 html-react-parser 將佔位符替換為 Docusaurus 的 CodeBlock
 const mdxOutput = `---
 title: ${JSON.stringify(docTitle)}
 toc_min_heading_level: 2
@@ -167,17 +191,35 @@ toc_max_heading_level: 3
 import '/src/LaTeXML/ar5iv-fonts.css';
 import '/src/LaTeXML/scoped-ar5iv.css';
 import htmlContent from '!!raw-loader!./${cleanHtmlName}';
+import CodeBlock from '@theme/CodeBlock';
+import parse from 'html-react-parser';
 
 export const toc = ${JSON.stringify(toc, null, 2)};
 
-<article 
-  className="ltx_document" 
-  dangerouslySetInnerHTML={{ __html: htmlContent }} 
-/>
+{/* Node.js 提取的程式碼資料庫 */}
+export const codeBlocks = ${JSON.stringify(extractedCodeBlocks, null, 2)};
+
+export const parseOptions = {
+  replace: (domNode) => {
+    if (domNode.attribs && domNode.attribs.class === 'docusaurus-code-block') {
+      const idx = parseInt(domNode.attribs['data-index'], 10);
+      const block = codeBlocks[idx];
+      if (block) {
+        // 動態返回 Docusaurus 原生程式碼區塊
+        return <CodeBlock language={block.lang}>{block.code}</CodeBlock>;
+      }
+    }
+  }
+};
+
+<article className="ltx_document">
+  {parse(htmlContent, parseOptions)}
+</article>
 `;
 
 fs.writeFileSync(mdxPath, mdxOutput);
 console.log(`✅ 轉換完成！`);
 console.log(`   - 標題: ${docTitle}`);
+console.log(`   - 攔截程式碼: ${extractedCodeBlocks.length} 個區塊`);
 console.log(`   - 生成 MDX: ${mdxPath}`);
 console.log(`   - 生成 HTML: ${cleanHtmlPath}`);
