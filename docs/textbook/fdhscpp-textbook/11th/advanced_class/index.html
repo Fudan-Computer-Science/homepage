@@ -1,0 +1,1442 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-textbook/fdhscpp-textbook/11th/advanced_class/index" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">FDCS 11th 進階班講義 | 復旦程式設計班</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://Fudan-Computer-Science.github.io/homepage/img/FDHS_CPP-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://Fudan-Computer-Science.github.io/homepage/img/FDHS_CPP-social-card.jpg"><meta data-rh="true" property="og:url" content="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"><meta data-rh="true" property="og:locale" content="zh_TW"><meta data-rh="true" name="docusaurus_locale" content="zh-TW"><meta data-rh="true" name="docsearch:language" content="zh-TW"><meta data-rh="true" name="algolia-site-verification" content="4FAED7C9D2D56335"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="FDCS 11th 進階班講義 | 復旦程式設計班"><meta data-rh="true" name="description" content="&lt;article"><meta data-rh="true" property="og:description" content="&lt;article"><link data-rh="true" rel="icon" href="/homepage/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"><link data-rh="true" rel="alternate" href="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/" hreflang="zh-TW"><link data-rh="true" rel="alternate" href="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/" hreflang="x-default"><link data-rh="true" rel="preconnect" href="https://P2A7UCAY5O-dsn.algolia.net" crossorigin="anonymous"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"講義","item":"https://Fudan-Computer-Science.github.io/homepage/docs/textbook/"},{"@type":"ListItem","position":2,"name":"歷屆講義","item":"https://Fudan-Computer-Science.github.io/homepage/docs/category/歷屆講義"},{"@type":"ListItem","position":3,"name":"第十一屆","item":"https://Fudan-Computer-Science.github.io/homepage/docs/category/第十一屆"},{"@type":"ListItem","position":4,"name":"FDCS 11th 進階班講義","item":"https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"}]}</script><link rel="alternate" type="application/rss+xml" href="/homepage/blog/rss.xml" title="復旦程式設計班 RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/homepage/blog/atom.xml" title="復旦程式設計班 Atom Feed">
+
+
+
+
+<link rel="search" type="application/opensearchdescription+xml" title="復旦程式設計班" href="/homepage/opensearch.xml">
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css" integrity="sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM" crossorigin="anonymous"><link rel="stylesheet" href="/homepage/assets/css/styles.a40b7414.css">
+<script src="/homepage/assets/js/runtime~main.da94daf1.js" defer="defer"></script>
+<script src="/homepage/assets/js/main.eb876a5f.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/homepage/img/logo.svg"><div role="region" aria-label="跳至主要内容"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">跳至主要内容</a></div><nav aria-label="主導航" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="切換導覽列" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" target="_self" href="/homepage/"><div class="navbar__logo"><img src="/homepage/img/logo.svg" alt="FDCS Logo" class="themedComponent_mlkZ themedComponent--light_NVdE" height="32" width="32"><img src="/homepage/img/logo.svg" alt="FDCS Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="32" width="32"></div><b class="navbar__title text--truncate">FDCS復旦程式設計班</b></a><a class="navbar__item navbar__link" href="/homepage/docs/intro/">介紹</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/homepage/docs/textbook/">講義</a><a href="https://dandanjudge-v2.fdhs.tyc.edu.tw/" target="_self" rel="noopener noreferrer" class="navbar__item navbar__link">旦旦解題網</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a class="navbar__item navbar__link" href="/homepage/Calendar/">行事曆</a><a class="navbar__item navbar__link" href="/homepage/games/">神奇小遊戲(?</a><a href="https://github.com/Fudan-Computer-Science/homepage/tree/main/blog" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="切換淺色/深色模式（當前為system mode）"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" class="DocSearch DocSearch-Button" aria-label="搜尋 (Meta+k)" aria-keyshortcuts="Meta+k"><span class="DocSearch-Button-Container"><svg width="20" height="20" class="DocSearch-Search-Icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" stroke="currentColor" fill="none" stroke-width="1.4"></circle><path d="m21 21-4.3-4.3" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="DocSearch-Button-Placeholder">搜尋</span></span><span class="DocSearch-Button-Keys"></span></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="回到頂部" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="文件側邊欄" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/homepage/docs/textbook/"><span title="講義" class="categoryLinkLabel_W154">講義</span></a><button aria-label="收起側邊欄分類 &#x27;講義&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/"><span title="目錄" class="linkLabel_WmDU">目錄</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/textbook/Beginner_textbook/"><span title="入班考講義" class="categoryLinkLabel_W154">入班考講義</span></a><button aria-label="展開側邊欄分類 &#x27;入班考講義&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/演算法講義/"><span title="演算法講義" class="categoryLinkLabel_W154">演算法講義</span></a><button aria-label="展開側邊欄分類 &#x27;演算法講義&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex="0" href="/homepage/docs/category/歷屆講義/"><span title="歷屆講義" class="categoryLinkLabel_W154">歷屆講義</span></a><button aria-label="收起側邊欄分類 &#x27;歷屆講義&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十五屆/"><span title="第十五屆" class="categoryLinkLabel_W154">第十五屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十五屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十四屆/"><span title="第十四屆" class="categoryLinkLabel_W154">第十四屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十四屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十三屆/"><span title="第十三屆" class="categoryLinkLabel_W154">第十三屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十三屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十二屆/"><span title="第十二屆" class="categoryLinkLabel_W154">第十二屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十二屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex="0" href="/homepage/docs/category/第十一屆/"><span title="第十一屆" class="categoryLinkLabel_W154">第十一屆</span></a><button aria-label="收起側邊欄分類 &#x27;第十一屆&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/11th_begin/"><span title="FDCS 11th 初階班講義" class="linkLabel_WmDU">FDCS 11th 初階班講義</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-4 menu__list-item"><div class="menu__list-item-collapsible menu__list-item-collapsible--active"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" aria-current="page" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"><span title="FDCS 11th 進階班講義" class="categoryLinkLabel_W154">FDCS 11th 進階班講義</span></a><button aria-label="收起側邊欄分類 &#x27;FDCS 11th 進階班講義&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-5 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/"><span title="競程觀念" class="linkLabel_WmDU">競程觀念</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-5 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/complexity/"><span title="複雜度" class="linkLabel_WmDU">複雜度</span></a></li></ul></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十屆/"><span title="第十屆" class="categoryLinkLabel_W154">第十屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第九屆/"><span title="第九屆" class="categoryLinkLabel_W154">第九屆</span></a><button aria-label="展開側邊欄分類 &#x27;第九屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/歷屆簡報/"><span title="歷屆簡報" class="categoryLinkLabel_W154">歷屆簡報</span></a><button aria-label="展開側邊欄分類 &#x27;歷屆簡報&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/社團講義/"><span title="社團講義" class="categoryLinkLabel_W154">社團講義</span></a><button aria-label="展開側邊欄分類 &#x27;社團講義&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/網站維護手冊/"><span title="網站維護手冊" class="categoryLinkLabel_W154">網站維護手冊</span></a><button aria-label="展開側邊欄分類 &#x27;網站維護手冊&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="頁面路徑"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="主頁面" class="breadcrumbs__link" href="/homepage/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/textbook/"><span>講義</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/category/歷屆講義/"><span>歷屆講義</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/category/第十一屆/"><span>第十一屆</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">FDCS 11th 進階班講義</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">本頁導覽</button></div><div class="theme-doc-markdown markdown"><header><h1>111學年度成設班進階班規劃</h1></header>
+<!-- -->
+<!-- -->
+<article class="ltx_document">
+
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">進階教學組(郭勝威、賴宇弘)
+</span></span></div>
+
+<div id="p1" class="ltx_para" data-sourcepos="0:39:18-0:39:18">
+<!-- <p id="p1.1" class="ltx_p" data-sourcepos="0:39:18-0:39:18">shapes.geometric, arrows</p> -->
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:110:1-0:110:11"></div>
+
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:115:1-0:115:11"></div>
+<section id="S1" class="ltx_section" data-sourcepos="0:117:1-0:117:13">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:117:1-0:117:13"><span class="ltx_tag ltx_tag_section">1 </span>資訊</h2>
+
+<section id="S1.SS1" class="ltx_subsection" data-sourcepos="0:118:1-0:118:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:118:1-0:118:16"><span class="ltx_tag ltx_tag_subsection">1.1 </span>地點</h3>
+
+<div id="S1.SS1.p1" class="ltx_para" data-sourcepos="0:119:1-0:121:13">
+<p id="S1.SS1.p1.1" class="ltx_p ltx_align_center" data-sourcepos="0:120:6-0:120:6">復旦高級中學科學館第一電腦教室</p>
+</div>
+</section>
+<section id="S1.SS2" class="ltx_subsection" data-sourcepos="0:122:1-0:122:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:122:1-0:122:16"><span class="ltx_tag ltx_tag_subsection">1.2 </span>時間</h3>
+
+<div id="S1.SS2.2" class="ltx_logical-block" data-sourcepos="0:123:1-0:126:13">
+        
+<div id="S1.SS2.p1" class="ltx_para" data-sourcepos="0:123:1-0:126:13">
+<p id="S1.SS2.p1.1" class="ltx_p ltx_align_center" data-sourcepos="0:124:6-0:124:6">禮拜五17:00 到 20:50</p>
+<p id="S1.SS2.p1.2" class="ltx_p ltx_align_center" data-sourcepos="0:125:6-0:125:6">在無校車和段考前一個禮拜暫停。</p>
+</div>
+      
+</div>
+</section>
+</section>
+<section id="S2" class="ltx_section" data-sourcepos="0:127:1-0:127:15">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:127:1-0:127:15"><span class="ltx_tag ltx_tag_section">2 </span>教學方式</h2>
+
+<section id="S2.SS1" class="ltx_subsection" data-sourcepos="0:128:1-0:128:20">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:128:1-0:128:20"><span class="ltx_tag ltx_tag_subsection">2.1 </span>課程時間安排</h3>
+
+<div id="S2.SS1.p1" class="ltx_para" data-sourcepos="0:130:2-0:130:2">
+<p id="S2.SS1.p1.1" class="ltx_p" data-sourcepos="0:130:2-0:130:2">因為講義應該會提早生成出來，
+所以目前預計是能上就盡量上，
+如果有發現學員出現理解困難的時候，
+應該會讓大家休息一下，
+透過考試複習以前學過的東西。</p>
+</div>
+<div id="S2.SS1.p2" class="ltx_para" data-sourcepos="0:137:1-0:139:13">
+<p id="S2.SS1.p2.1" class="ltx_p ltx_align_center" data-sourcepos="0:138:6-0:138:6">整體流程大概如下</p>
+</div>
+<figure id="S2.SS1.fig1" class="ltx_figure" data-sourcepos="0:141:1-0:161:13"><span class="ltx_inline-block"><svg id="S2.SS1.pic1" class="ltx_picture" data-sourcepos="0:160:1-0:160:18" height="197.4" overflow="visible" version="1.1" viewBox="0 0 620.01 197.4" width="620.01"><g data-sourcepos="0:160:1-0:160:18" transform="translate(0,197.4) matrix(1 0 0 -1 0 0)"><g data-sourcepos="0:160:1-0:160:18" transform="translate(63.94,0)"><g data-sourcepos="0:160:1-0:160:18" transform="translate(0,177.44)"><g data-sourcepos="0:142:39-0:142:39"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:142:39-0:142:39" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:142:39-0:142:39" fill="#000000"><g data-sourcepos="0:142:39-0:142:39" stroke-width="0.4pt"><g data-sourcepos="0:160:1-0:160:18"><g data-sourcepos="0:142:39-0:142:39"><g data-sourcepos="0:146:1-0:146:33"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:146:1-0:146:33" stroke="#000000"><g style="--ltx-fill-color:#1D4765;" data-sourcepos="0:146:1-0:146:33" fill="#1D4765"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:146:1-0:146:33" stroke="#000000"><g style="--ltx-fill-color:#1D4765;" data-sourcepos="0:146:1-0:146:33" fill="#1D4765"><path d="M 58.13 19.69 L -58.13 19.69 C -61.19 19.69 -63.67 17.21 -63.67 14.15 L -63.67 -14.15 C -63.67 -17.21 -61.19 -19.69 -58.13 -19.69 L 58.13 -19.69 C 61.19 -19.69 63.67 -17.21 63.67 -14.15 L 63.67 14.15 C 63.67 17.21 61.19 19.69 58.13 19.69 Z M -63.67 -19.69" data-sourcepos="0:146:1-0:146:33"></path></g></g><g data-sourcepos="0:146:1-0:146:33" transform="matrix(1.0 0.0 0.0 1.0 -59.06 -3.46)"><g style="--ltx-stroke-color:#FFFFFF;" data-sourcepos="0:146:1-0:146:33" stroke="#FFFFFF"><g style="--ltx-fill-color:#FFFFFF;" data-sourcepos="0:146:1-0:146:33" fill="#FFFFFF"><g data-sourcepos="0:146:27-0:146:33"><foreignObject style="--ltx-fo-width:8.54em;--ltx-fo-height:0.7em;--ltx-fo-depth:0.2em;font-size:10pt;" height="12.45" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="118.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S2.SS1.pic1.1" class="ltx_inline-block ltx_minipage ltx_align_top" style="--ltx-box-width:8.54em;" data-sourcepos="0:146:27-0:146:33">
+<span id="S2.SS1.pic1.1.1" class="ltx_p" data-sourcepos="0:146:27-0:146:27"></span>
+<span id="S2.SS1.pic1.1.2" class="ltx_p" data-sourcepos="0:146:28-0:146:28"><span id="S2.SS1.pic1.1.2.1" class="ltx_text" style="--ltx-fg-color:#FFFFFF;" data-sourcepos="0:146:28-0:146:28">開始上課</span></span>
+</span></span></span></foreignObject></g></g></g></g></g></g></g><g data-sourcepos="0:147:1-0:147:97"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:147:1-0:147:97" stroke="#000000"><g style="--ltx-fill-color:#A7D1D9;" data-sourcepos="0:147:1-0:147:97" fill="#A7D1D9"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:147:1-0:147:97" stroke="#000000"><g style="--ltx-fill-color:#A7D1D9;" data-sourcepos="0:147:1-0:147:97" fill="#A7D1D9"><path d="M -63.67 -98.43 h 127.33 v 39.37 h -127.33 Z" data-sourcepos="0:147:1-0:147:97"></path></g></g><g data-sourcepos="0:147:1-0:147:97" transform="matrix(1.0 0.0 0.0 1.0 -59.06 -75.28)"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:147:1-0:147:97" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:147:1-0:147:97" fill="#000000"><g data-sourcepos="0:147:72-0:147:97"><foreignObject style="--ltx-fo-width:8.54em;--ltx-fo-height:0.7em;--ltx-fo-depth:1.2em;font-size:10pt;" height="26.29" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="118.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S2.SS1.pic1.2" class="ltx_inline-block ltx_minipage ltx_align_top" style="--ltx-box-width:8.54em;" data-sourcepos="0:147:72-0:147:97">
+<span id="S2.SS1.pic1.2.1" class="ltx_p" data-sourcepos="0:147:72-0:147:72"></span>
+<span id="S2.SS1.pic1.2.2" class="ltx_p" data-sourcepos="0:147:73-0:147:73">演算法-1</span>
+<span id="S2.SS1.pic1.2.3" class="ltx_p" data-sourcepos="0:147:80-0:147:80">17:00<math id="S2.SS1.pic1.m1" class="ltx_Math" data-sourcepos="0:147:89-0:147:90" alttext="\sim" display="inline" intent=":literal"><mo>∼</mo></math>18:30</span>
+</span></span></span></foreignObject></g></g></g></g></g></g></g><g data-sourcepos="0:148:1-0:148:118"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:148:1-0:148:118" stroke="#000000"><g style="--ltx-fill-color:#BEBBB7;" data-sourcepos="0:148:1-0:148:118" fill="#BEBBB7"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:148:1-0:148:118" stroke="#000000"><g style="--ltx-fill-color:#BEBBB7;" data-sourcepos="0:148:1-0:148:118" fill="#BEBBB7"><path d="M 152.31 -104.8 L 182.4 -52.68 L 339.82 -52.68 L 309.73 -104.8 Z" data-sourcepos="0:148:1-0:148:118"></path></g></g><g data-sourcepos="0:148:1-0:148:118" transform="matrix(1.0 0.0 0.0 1.0 187.01 -66.98)"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:148:1-0:148:118" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:148:1-0:148:118" fill="#000000"><g data-sourcepos="0:148:87-0:148:118"><foreignObject style="--ltx-fo-width:8.54em;--ltx-fo-height:0.7em;--ltx-fo-depth:2.4em;font-size:10pt;" height="42.9" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="118.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S2.SS1.pic1.3" class="ltx_inline-block ltx_minipage ltx_align_top" style="--ltx-box-width:8.54em;" data-sourcepos="0:148:87-0:148:118">
+<span id="S2.SS1.pic1.3.1" class="ltx_p" data-sourcepos="0:148:87-0:148:87"></span>
+<span id="S2.SS1.pic1.3.2" class="ltx_p ltx_align_left" data-sourcepos="0:148:88-0:148:88">確認學員狀態</span>
+<span id="S2.SS1.pic1.3.3" class="ltx_p ltx_align_left" data-sourcepos="0:148:96-0:148:96">吃飯休息</span>
+<span id="S2.SS1.pic1.3.4" class="ltx_p ltx_align_left" data-sourcepos="0:148:102-0:148:102">18:30<math id="S2.SS1.pic1.m2" class="ltx_Math" data-sourcepos="0:148:111-0:148:112" alttext="\sim" display="inline" intent=":literal"><mo>∼</mo></math>7:00</span>
+</span></span></span></foreignObject></g></g></g></g></g></g></g><g data-sourcepos="0:150:1-0:150:107"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:150:1-0:150:107" stroke="#000000"><g style="--ltx-fill-color:#A7D1D9;" data-sourcepos="0:150:1-0:150:107" fill="#A7D1D9"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:150:1-0:150:107" stroke="#000000"><g style="--ltx-fill-color:#A7D1D9;" data-sourcepos="0:150:1-0:150:107" fill="#A7D1D9"><path d="M 428.46 -98.43 h 127.33 v 39.37 h -127.33 Z" data-sourcepos="0:150:1-0:150:107"></path></g></g><g data-sourcepos="0:150:1-0:150:107" transform="matrix(1.0 0.0 0.0 1.0 433.07 -75.28)"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:150:1-0:150:107" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:150:1-0:150:107" fill="#000000"><g data-sourcepos="0:150:87-0:150:107"><foreignObject style="--ltx-fo-width:8.54em;--ltx-fo-height:0.7em;--ltx-fo-depth:1.2em;font-size:10pt;" height="26.29" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="118.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S2.SS1.pic1.4" class="ltx_inline-block ltx_minipage ltx_align_top" style="--ltx-box-width:8.54em;" data-sourcepos="0:150:87-0:150:107">
+<span id="S2.SS1.pic1.4.1" class="ltx_p" data-sourcepos="0:150:87-0:150:87"></span>
+<span id="S2.SS1.pic1.4.2" class="ltx_p" data-sourcepos="0:150:88-0:150:88">演算法-2</span>
+<span id="S2.SS1.pic1.4.3" class="ltx_p" data-sourcepos="0:150:99-0:150:100"><math id="S2.SS1.pic1.m3" class="ltx_Math" data-sourcepos="0:150:99-0:150:100" alttext="\sim" display="inline" intent=":literal"><mo>∼</mo></math>21:00</span>
+</span></span></span></foreignObject></g></g></g></g></g></g></g><g data-sourcepos="0:151:1-0:151:102"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:151:1-0:151:102" stroke="#000000"><g style="--ltx-fill-color:#A7D1D9;" data-sourcepos="0:151:1-0:151:102" fill="#A7D1D9"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:151:1-0:151:102" stroke="#000000"><g style="--ltx-fill-color:#A7D1D9;" data-sourcepos="0:151:1-0:151:102" fill="#A7D1D9"><path d="M 428.46 -177.17 h 127.33 v 39.37 h -127.33 Z" data-sourcepos="0:151:1-0:151:102"></path></g></g><g data-sourcepos="0:151:1-0:151:102" transform="matrix(1.0 0.0 0.0 1.0 433.07 -154.02)"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:151:1-0:151:102" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:151:1-0:151:102" fill="#000000"><g data-sourcepos="0:151:81-0:151:102"><foreignObject style="--ltx-fo-width:8.54em;--ltx-fo-height:0.7em;--ltx-fo-depth:1.2em;font-size:10pt;" height="26.29" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="118.17"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S2.SS1.pic1.5" class="ltx_inline-block ltx_minipage ltx_align_top" style="--ltx-box-width:8.54em;" data-sourcepos="0:151:81-0:151:102">
+<span id="S2.SS1.pic1.5.1" class="ltx_p" data-sourcepos="0:151:81-0:151:81"></span>
+<span id="S2.SS1.pic1.5.2" class="ltx_p" data-sourcepos="0:151:82-0:151:82">休息&amp;考試</span>
+<span id="S2.SS1.pic1.5.3" class="ltx_p" data-sourcepos="0:151:94-0:151:95"><math id="S2.SS1.pic1.m4" class="ltx_Math" data-sourcepos="0:151:94-0:151:95" alttext="\sim" display="inline" intent=":literal"><mo>∼</mo></math>21:00</span>
+</span></span></span></foreignObject></g></g></g></g></g></g></g><path style="fill:none" d="M 0 -19.96 L 0 -58.14" data-sourcepos="0:154:1-0:154:36"></path><g data-sourcepos="0:154:1-0:154:36"><g data-sourcepos="0:154:1-0:154:36" transform="matrix(0.0 -1.0 1.0 0.0 0 -58.14)"><g data-sourcepos="0:154:1-0:154:36" stroke-width="0.32pt"><g data-sourcepos="0:154:1-0:154:36" stroke-dasharray="none" stroke-dashoffset="0.0pt"><g data-sourcepos="0:154:1-0:154:36" stroke-linecap="round"><g data-sourcepos="0:154:1-0:154:36" stroke-linejoin="round"><path style="fill:none" d="M -1.66 2.21 C -1.52 1.38 0 0.14 0.42 0 C 0 -0.14 -1.52 -1.38 -1.66 -2.21" data-sourcepos="0:154:1-0:154:36"></path></g></g></g></g></g></g><path style="fill:none" d="M 63.94 -78.74 L 166.39 -78.74" data-sourcepos="0:155:1-0:155:47"></path><g data-sourcepos="0:155:1-0:155:47"><g data-sourcepos="0:155:1-0:155:47" transform="matrix(1.0 0.0 0.0 1.0 166.39 -78.74)"><g data-sourcepos="0:155:1-0:155:47" stroke-width="0.32pt"><g data-sourcepos="0:155:1-0:155:47" stroke-dasharray="none" stroke-dashoffset="0.0pt"><g data-sourcepos="0:155:1-0:155:47" stroke-linecap="round"><g data-sourcepos="0:155:1-0:155:47" stroke-linejoin="round"><path style="fill:none" d="M -1.66 2.21 C -1.52 1.38 0 0.14 0.42 0 C 0 -0.14 -1.52 -1.38 -1.66 -2.21" data-sourcepos="0:155:1-0:155:47"></path></g></g></g></g></g></g><path style="fill:none" d="M 325.1 -78.74 L 427.55 -78.74" data-sourcepos="0:156:1-0:156:69"></path><g data-sourcepos="0:156:1-0:156:69"><g data-sourcepos="0:156:1-0:156:69" transform="matrix(1.0 0.0 0.0 1.0 427.55 -78.74)"><g data-sourcepos="0:156:1-0:156:69" stroke-width="0.32pt"><g data-sourcepos="0:156:1-0:156:69" stroke-dasharray="none" stroke-dashoffset="0.0pt"><g data-sourcepos="0:156:1-0:156:69" stroke-linecap="round"><g data-sourcepos="0:156:1-0:156:69" stroke-linejoin="round"><path style="fill:none" d="M -1.66 2.21 C -1.52 1.38 0 0.14 0.42 0 C 0 -0.14 -1.52 -1.38 -1.66 -2.21" data-sourcepos="0:156:1-0:156:69"></path></g></g></g></g></g></g><g data-sourcepos="0:156:68-0:156:68"><g data-sourcepos="0:156:68-0:156:68" transform="matrix(1.0 0.0 0.0 1.0 366.26 -71.08)"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:156:68-0:156:68" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:156:68-0:156:68" fill="#000000"><foreignObject style="--ltx-fo-width:1.5em;--ltx-fo-height:0.7em;--ltx-fo-depth:0.2em;font-size:10pt;" data-sourcepos="0:156:68-0:156:68" height="12.45" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="20.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S2.SS1.pic1.6" class="ltx_text" data-sourcepos="0:156:68-0:156:68">良好</span></span></span></foreignObject></g></g></g></g><path style="fill:none" d="M 246.06 -105.08 L 246.06 -157.48 L 427.55 -157.48" data-sourcepos="0:157:1-0:157:102"></path><g data-sourcepos="0:157:1-0:157:102"><g data-sourcepos="0:157:1-0:157:102" transform="matrix(1.0 0.0 0.0 1.0 427.55 -157.48)"><g data-sourcepos="0:157:1-0:157:102" stroke-width="0.32pt"><g data-sourcepos="0:157:1-0:157:102" stroke-dasharray="none" stroke-dashoffset="0.0pt"><g data-sourcepos="0:157:1-0:157:102" stroke-linecap="round"><g data-sourcepos="0:157:1-0:157:102" stroke-linejoin="round"><path style="fill:none" d="M -1.66 2.21 C -1.52 1.38 0 0.14 0.42 0 C 0 -0.14 -1.52 -1.38 -1.66 -2.21" data-sourcepos="0:157:1-0:157:102"></path></g></g></g></g></g></g><g data-sourcepos="0:157:101-0:157:101"><g data-sourcepos="0:157:101-0:157:101" transform="matrix(1.0 0.0 0.0 1.0 383.32 -149.82)"><g style="--ltx-stroke-color:#000000;" data-sourcepos="0:157:101-0:157:101" stroke="#000000"><g style="--ltx-fill-color:#000000;" data-sourcepos="0:157:101-0:157:101" fill="#000000"><foreignObject style="--ltx-fo-width:1.5em;--ltx-fo-height:0.7em;--ltx-fo-depth:0.2em;font-size:10pt;" data-sourcepos="0:157:101-0:157:101" height="12.45" overflow="visible" transform="matrix(1 0 0 -1 0 9.69)" width="20.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content"><span id="S2.SS1.pic1.7" class="ltx_text" data-sourcepos="0:157:101-0:157:101">不好</span></span></span></foreignObject></g></g></g></g></g></g></g></g></g></g></g></g></g></svg></span>
+</figure>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:163:1-0:163:11"></div>
+</section>
+<section id="S2.SS2" class="ltx_subsection" data-sourcepos="0:164:1-0:164:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:164:1-0:164:16"><span class="ltx_tag ltx_tag_subsection">2.2 </span>上課</h3>
+
+<div id="S2.SS2.p1" class="ltx_para" data-sourcepos="0:165:2-0:165:2">
+<p id="S2.SS2.p1.1" class="ltx_p" data-sourcepos="0:165:2-0:165:2">上課目前還在思考要以哪一中方式來教學，
+目前有幾種想法。</p>
+</div>
+<div id="S2.SS2.p2" class="ltx_para" style="--ltx-skip-before:20.0pt;" data-sourcepos="0:170:1-0:233:16">
+<ol id="S2.I1" class="ltx_enumerate" data-sourcepos="0:170:1-0:233:16">
+<li id="S2.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:172:10-0:172:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S2.I1.i1.p1" class="ltx_para" data-sourcepos="0:172:10-0:172:10">
+<p id="S2.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:172:10-0:172:10">維持之前的教法，
+在課堂上把每一個觀念講清楚
+<br class="ltx_break" data-sourcepos="0:174:16-0:174:16"><span id="S2.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:174:20-0:174:20">優點</span>:</p>
+<ol id="S2.I1.i1.I1" class="ltx_enumerate" data-sourcepos="0:176:1-0:179:28">
+<li id="S2.I1.i1.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:177:24-0:177:24"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S2.I1.i1.I1.i1.p1" class="ltx_para" data-sourcepos="0:177:24-0:177:24">
+<p id="S2.I1.i1.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:177:24-0:177:24">可以最大程度的提供優質的教學</p>
+</div></li>
+<li id="S2.I1.i1.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:178:24-0:178:24"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S2.I1.i1.I1.i2.p1" class="ltx_para" data-sourcepos="0:178:24-0:178:24">
+<p id="S2.I1.i1.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:178:24-0:178:24">可以讓較不主動的學員學到基本的演算法</p>
+</div></li>
+</ol>
+</div>
+<div id="S2.I1.i1.p2" class="ltx_para" data-sourcepos="0:182:20-0:182:20">
+<p id="S2.I1.i1.p2.1" class="ltx_p" data-sourcepos="0:182:20-0:182:20"><span id="S2.I1.i1.p2.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:182:20-0:182:20">缺點</span>:</p>
+<ol id="S2.I1.i1.I2" class="ltx_enumerate" data-sourcepos="0:184:1-0:187:28">
+<li id="S2.I1.i1.I2.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:185:24-0:185:24"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S2.I1.i1.I2.i1.p1" class="ltx_para" data-sourcepos="0:185:24-0:185:24">
+<p id="S2.I1.i1.I2.i1.p1.1" class="ltx_p" data-sourcepos="0:185:24-0:185:24">需要花的時間較多，能教的演算法較少</p>
+</div></li>
+<li id="S2.I1.i1.I2.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:186:24-0:186:24"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S2.I1.i1.I2.i2.p1" class="ltx_para" data-sourcepos="0:186:24-0:186:24">
+<p id="S2.I1.i1.I2.i2.p1.1" class="ltx_p" data-sourcepos="0:186:24-0:186:24">因為需要在聽的時候理解，所以可能會導致學員因為無法理解而喪失自信心抑或是熱誠</p>
+</div></li>
+</ol>
+</div></li>
+<li id="S2.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:192:10-0:192:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S2.I1.i2.p1" class="ltx_para" data-sourcepos="0:192:10-0:192:10">
+<p id="S2.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:192:10-0:192:10">提前兩到三個禮拜把講義釋出，然後上課讓他們提問。
+<br class="ltx_break" data-sourcepos="0:193:16-0:193:16"><span id="S2.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:193:20-0:193:20">優點</span>:</p>
+<ol id="S2.I1.i2.I1" class="ltx_enumerate" data-sourcepos="0:195:1-0:198:28">
+<li id="S2.I1.i2.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:196:24-0:196:24"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S2.I1.i2.I1.i1.p1" class="ltx_para" data-sourcepos="0:196:24-0:196:24">
+<p id="S2.I1.i2.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:196:24-0:196:24">進度可以進展的比較快</p>
+</div></li>
+<li id="S2.I1.i2.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:197:24-0:197:24"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S2.I1.i2.I1.i2.p1" class="ltx_para" data-sourcepos="0:197:24-0:197:24">
+<p id="S2.I1.i2.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:197:24-0:197:24">透過上課問問題的方式，可以叫清楚的了解學員們的問題並且提供適當的解釋</p>
+</div></li>
+</ol>
+</div>
+<div id="S2.I1.i2.p2" class="ltx_para" data-sourcepos="0:201:20-0:201:20">
+<p id="S2.I1.i2.p2.1" class="ltx_p" data-sourcepos="0:201:20-0:201:20"><span id="S2.I1.i2.p2.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:201:20-0:201:20">缺點</span>:</p>
+<ol id="S2.I1.i2.I2" class="ltx_enumerate" data-sourcepos="0:203:1-0:207:28">
+<li id="S2.I1.i2.I2.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:204:24-0:204:24"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S2.I1.i2.I2.i1.p1" class="ltx_para" data-sourcepos="0:204:24-0:204:24">
+<p id="S2.I1.i2.I2.i1.p1.1" class="ltx_p" data-sourcepos="0:204:24-0:204:24">學員可能害怕提問導致課程變得很尷尬</p>
+</div></li>
+<li id="S2.I1.i2.I2.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:205:24-0:205:24"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S2.I1.i2.I2.i2.p1" class="ltx_para" data-sourcepos="0:205:24-0:205:24">
+<p id="S2.I1.i2.I2.i2.p1.1" class="ltx_p" data-sourcepos="0:205:24-0:205:24">可能沒有人會去讀講義，導致沒什麼學員學到東西</p>
+</div></li>
+<li id="S2.I1.i2.I2.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:206:24-0:206:24"><span class="ltx_tag ltx_tag_item">(c)</span> 
+<div id="S2.I1.i2.I2.i3.p1" class="ltx_para" data-sourcepos="0:206:24-0:206:24">
+<p id="S2.I1.i2.I2.i3.p1.1" class="ltx_p" data-sourcepos="0:206:24-0:206:24">很看中講義的詳細度，如果不夠詳細就會導致學員學習效率降低的行為</p>
+</div></li>
+</ol>
+</div></li>
+<li id="S2.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:212:10-0:212:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S2.I1.i3.p1" class="ltx_para" data-sourcepos="0:212:10-0:212:10">
+<p id="S2.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:212:10-0:212:10">在上課時直接解題，讓學員誰可以提問不會的語法，和不了解的部分。
+<br class="ltx_break" data-sourcepos="0:213:16-0:213:16"><span id="S2.I1.i3.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:213:20-0:213:20">優點</span>:</p>
+<ol id="S2.I1.i3.I1" class="ltx_enumerate" data-sourcepos="0:215:1-0:218:24">
+<li id="S2.I1.i3.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:216:20-0:216:20"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S2.I1.i3.I1.i1.p1" class="ltx_para" data-sourcepos="0:216:20-0:216:20">
+<p id="S2.I1.i3.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:216:20-0:216:20">可以讓學員熟悉實作方式和<span id="S2.I1.i3.I1.i1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:216:45-0:216:45">debug</span>技巧</p>
+</div></li>
+<li id="S2.I1.i3.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:217:20-0:217:20"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S2.I1.i3.I1.i2.p1" class="ltx_para" data-sourcepos="0:217:20-0:217:20">
+<p id="S2.I1.i3.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:217:20-0:217:20">透過邊實作邊講解的過程可以讓學員更了解每一區塊的程式碼所需要完成的事情，進一步了解原理
+<br class="ltx_break" data-sourcepos="0:218:13-0:218:13"></p>
+</div></li>
+</ol>
+</div>
+<div id="S2.I1.i3.p2" class="ltx_para" data-sourcepos="0:222:20-0:222:20">
+<p id="S2.I1.i3.p2.1" class="ltx_p" data-sourcepos="0:222:20-0:222:20"><span id="S2.I1.i3.p2.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:222:20-0:222:20">缺點</span>:</p>
+<ol id="S2.I1.i3.I2" class="ltx_enumerate" data-sourcepos="0:224:1-0:231:24">
+<li id="S2.I1.i3.I2.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:226:18-0:226:18"><span class="ltx_tag ltx_tag_item">(a)</span> 
+<div id="S2.I1.i3.I2.i1.p1" class="ltx_para" data-sourcepos="0:226:18-0:226:18">
+<p id="S2.I1.i3.I2.i1.p1.1" class="ltx_p" data-sourcepos="0:226:18-0:226:18">現場實作很考驗教學的功力，還有打字的速度</p>
+</div></li>
+<li id="S2.I1.i3.I2.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:228:18-0:228:18"><span class="ltx_tag ltx_tag_item">(b)</span> 
+<div id="S2.I1.i3.I2.i2.p1" class="ltx_para" data-sourcepos="0:228:18-0:228:18">
+<p id="S2.I1.i3.I2.i2.p1.1" class="ltx_p" data-sourcepos="0:228:18-0:228:18">時間較難把控，因為<span id="S2.I1.i3.I2.i2.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:228:38-0:228:38">bug</span>可能會出現</p>
+</div></li>
+<li id="S2.I1.i3.I2.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:230:18-0:230:18"><span class="ltx_tag ltx_tag_item">(c)</span> 
+<div id="S2.I1.i3.I2.i3.p1" class="ltx_para" data-sourcepos="0:230:18-0:230:18">
+<p id="S2.I1.i3.I2.i3.p1.1" class="ltx_p" data-sourcepos="0:230:18-0:230:18">可能會出現學員來不及理解<span id="S2.I1.i3.I2.i3.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:230:42-0:230:42">code</span>就打完的情況</p>
+</div></li>
+</ol>
+</div></li>
+</ol>
+</div>
+<div id="S2.SS2.p3" class="ltx_para" style="--ltx-skip-before:20.0pt;" data-sourcepos="0:237:2-0:237:2">
+<p id="S2.SS2.p3.1" class="ltx_p" data-sourcepos="0:237:2-0:237:2">現在一切都還沒有定論，
+總之還是需要看學員參與程度來決定使用哪一種教學方式。</p>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:240:1-0:240:11"></div>
+</section>
+<section id="S2.SS3" class="ltx_subsection" data-sourcepos="0:241:1-0:241:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:241:1-0:241:16"><span class="ltx_tag ltx_tag_subsection">2.3 </span>考試</h3>
+
+<section id="S2.SS3.SSS1" class="ltx_subsubsection" data-sourcepos="0:244:1-0:244:19">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:244:1-0:244:19"><span class="ltx_tag ltx_tag_subsubsection">2.3.1 </span>小考</h4>
+
+<div id="S2.SS3.SSS1.p1" class="ltx_para" data-sourcepos="0:246:2-0:246:2">
+<p id="S2.SS3.SSS1.p1.1" class="ltx_p" data-sourcepos="0:246:2-0:246:2">小考應該會相對的較隨性一點，
+可能會定期，
+也可能會在讓學員們放鬆的練習一下的時候
+目前預計每次小考會有<span id="S2.SS3.SSS1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:249:21-0:249:21">3</span>至<span id="S2.SS3.SSS1.p1.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:249:32-0:249:32">4</span>題。
+分配預計會有</p>
+<ul id="S2.I2" class="ltx_itemize" data-sourcepos="0:252:1-0:256:14">
+<li id="S2.I2.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:253:12-0:253:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i1.p1" class="ltx_para" data-sourcepos="0:253:12-0:253:12">
+<p id="S2.I2.i1.p1.1" class="ltx_p" data-sourcepos="0:253:12-0:253:12">1題水題</p>
+</div></li>
+<li id="S2.I2.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:254:12-0:254:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i2.p1" class="ltx_para" data-sourcepos="0:254:12-0:254:12">
+<p id="S2.I2.i2.p1.1" class="ltx_p" data-sourcepos="0:254:12-0:254:12">1至2題模板題</p>
+</div></li>
+<li id="S2.I2.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:255:12-0:255:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I2.i3.p1" class="ltx_para" data-sourcepos="0:255:12-0:255:12">
+<p id="S2.I2.i3.p1.1" class="ltx_p" data-sourcepos="0:255:12-0:255:12">1題難題</p>
+</div></li>
+</ul>
+</div>
+<div id="S2.SS3.SSS1.p2" class="ltx_para ltx_noindent" data-sourcepos="0:259:10-0:259:10">
+<p id="S2.SS3.SSS1.p2.1" class="ltx_p" data-sourcepos="0:259:12-0:259:12">就希望可以讓學員們有一定的成就感，
+也讓實力超群的人可以挑戰不同的題目。</p>
+</div>
+</section>
+<section id="S2.SS3.SSS2" class="ltx_subsubsection" data-sourcepos="0:262:1-0:262:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:262:1-0:262:20"><span class="ltx_tag ltx_tag_subsubsection">2.3.2 </span>期中考</h4>
+
+<div id="S2.SS3.SSS2.p1" class="ltx_para" data-sourcepos="0:264:2-0:264:2">
+<p id="S2.SS3.SSS2.p1.1" class="ltx_p" data-sourcepos="0:264:2-0:264:2">期中考則是需要認真的去出題，
+希望每一題都是新的，
+也可以有幾題十分有挑戰性的題目，
+目前預計是<span id="S2.SS3.SSS2.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:267:16-0:267:16">6</span>至<span id="S2.SS3.SSS2.p1.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:267:27-0:267:27">8</span>題，
+分配預計會有</p>
+<ul id="S2.I3" class="ltx_itemize" data-sourcepos="0:270:1-0:274:14">
+<li id="S2.I3.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:271:12-0:271:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i1.p1" class="ltx_para" data-sourcepos="0:271:12-0:271:12">
+<p id="S2.I3.i1.p1.1" class="ltx_p" data-sourcepos="0:271:12-0:271:12">2至3題水題</p>
+</div></li>
+<li id="S2.I3.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:272:12-0:272:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i2.p1" class="ltx_para" data-sourcepos="0:272:12-0:272:12">
+<p id="S2.I3.i2.p1.1" class="ltx_p" data-sourcepos="0:272:12-0:272:12">4至5題模板</p>
+</div></li>
+<li id="S2.I3.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:273:12-0:273:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I3.i3.p1" class="ltx_para" data-sourcepos="0:273:12-0:273:12">
+<p id="S2.I3.i3.p1.1" class="ltx_p" data-sourcepos="0:273:12-0:273:12">1至2題難題</p>
+</div></li>
+</ul>
+</div>
+<div id="S2.SS3.SSS2.p2" class="ltx_para ltx_noindent" data-sourcepos="0:277:10-0:277:10">
+<p id="S2.SS3.SSS2.p2.1" class="ltx_p" data-sourcepos="0:277:12-0:277:12">難題配置較少的原因是因為下一屆的程度可能不太樂觀，
+所以就儘量的放在扎實觀念上面，
+當然，
+模板題也是會有變化的，
+可能還是需要一點時間去思考。</p>
+</div>
+</section>
+</section>
+<section id="S2.SS4" class="ltx_subsection" data-sourcepos="0:286:1-0:286:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:286:1-0:286:16"><span class="ltx_tag ltx_tag_subsection">2.4 </span>作業</h3>
+
+<div id="S2.SS4.p1" class="ltx_para" data-sourcepos="0:288:2-0:288:2">
+<p id="S2.SS4.p1.1" class="ltx_p" data-sourcepos="0:288:2-0:288:2">基本上作業只會用來加分，
+因為進階班的作業都會有點難度，
+所以就留給想要拿到資優結業的人了。
+每個禮拜應該都會有作業，
+主要就是模板題，
+因為要在短短幾周內就學會一個演算法確實不太容易。</p>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:295:1-0:295:11"></div>
+</section>
+<section id="S2.SS5" class="ltx_subsection" data-sourcepos="0:296:1-0:296:20">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:296:1-0:296:20"><span class="ltx_tag ltx_tag_subsection">2.5 </span>講義製作方式</h3>
+
+<div id="S2.SS5.p1" class="ltx_para" data-sourcepos="0:298:2-0:298:2">
+<p id="S2.SS5.p1.1" class="ltx_p" data-sourcepos="0:298:2-0:298:2">主要是以<span id="S2.SS5.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:298:19-0:298:19">latex</span>為主，
+如果遇到需要當節課就產出來的話再使用<span id="S2.SS5.p1.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:299:34-0:299:34">hackmd</span>( 譬如: 當節小考題解 )，
+在講義的部分，
+我想信<span id="S2.SS5.p1.1.3" class="ltx_text ltx_font_bold" data-sourcepos="0:301:18-0:301:18">latex</span>有無限的可能性，
+目前比較熟悉的可能是流程圖製作的部分。
+所以以後可能會在演算法的過程中放下流程圖，
+在<span id="S2.SS5.p1.1.4" class="ltx_text ltx_font_bold" data-sourcepos="0:304:16-0:304:16">latex</span>的部分，
+受到了<a href="https://tioj.ck.tp.edu.tw/articles/5" title="" class="ltx_ref ltx_href" data-sourcepos="0:305:57-0:305:57">建中2016講義</a>的啟發，
+我也想來做一個類似的東西，
+所以之後的講義可能也會分成很多個大觀念，
+之後再分成小觀念，
+讓之後的人可以比較方便的參考。</p>
+</div>
+<div id="S2.SS5.p2" class="ltx_para" style="--ltx-skip-before:25.0pt;" data-sourcepos="0:312:2-0:312:2">
+<p id="S2.SS5.p2.1" class="ltx_p" data-sourcepos="0:312:2-0:312:2">然後講義我想再暑假把他爆肝出來，
+要不然高二好像太忙了，
+所以之後可能會在上課前兩三個禮拜就有講義可以讓他們先行預習，
+也許可以增進理解的效率。</p>
+</div>
+</section>
+<section id="S2.SS6" class="ltx_subsection" data-sourcepos="0:317:1-0:317:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:317:1-0:317:21"><span class="ltx_tag ltx_tag_subsection">2.6 </span>預計的課程風氣</h3>
+
+<div id="S2.SS6.p1" class="ltx_para" data-sourcepos="0:319:2-0:319:2">
+<p id="S2.SS6.p1.1" class="ltx_p" data-sourcepos="0:319:2-0:319:2">我們希望進階班是可以讓學員盡情討論的地方，
+所以可能之後可能也會如同<span id="S2.SS6.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:320:26-0:320:26">資訊之芽</span>一樣開<span id="S2.SS6.p1.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:320:43-0:320:43">slido</span>匿名討論，
+遇到不懂的就問出來
+總有一個人可以幫你解決的，
+也希望課堂上能上學員發表他們的意見，
+這樣也許在意見的碰撞當中就會出現新的想法。</p>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:330:1-0:330:11"></div>
+</section>
+</section>
+<section id="S3" class="ltx_section" data-sourcepos="0:331:1-0:331:13">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:331:1-0:331:13"><span class="ltx_tag ltx_tag_section">3 </span>必教</h2>
+
+<section id="S3.SS1" class="ltx_subsection" data-sourcepos="0:333:1-0:333:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:333:1-0:333:16"><span class="ltx_tag ltx_tag_subsection">3.1 </span>分治</h3>
+
+<section id="S3.SS1.SSSx1" class="ltx_subsubsection" data-sourcepos="0:334:1-0:334:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:334:1-0:334:22">概念簡述</h4>
+
+<div id="S3.SS1.SSSx1.p1" class="ltx_para" data-sourcepos="0:335:2-0:335:2">
+<p id="S3.SS1.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:335:2-0:335:2">透過把問題不斷的拆分( 通常是拆成兩半)，
+拆到不能再拆的時候再開始合併，
+再合併的同時處理左右兩邊的值，
+最後就可以得到答案。</p>
+</div>
+</section>
+<section id="S3.SS1.SSSx2" class="ltx_subsubsection" data-sourcepos="0:340:1-0:340:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:340:1-0:340:22">重要觀念</h4>
+
+<div id="S3.SS1.SSSx2.p1" class="ltx_para" data-sourcepos="0:342:1-0:350:16">
+<ol id="S3.I1" class="ltx_enumerate" data-sourcepos="0:342:1-0:350:16">
+<li id="S3.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:344:10-0:344:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I1.i1.p1" class="ltx_para" data-sourcepos="0:344:10-0:344:10">
+<p id="S3.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:344:10-0:344:10">遞迴的觀念要講清楚，
+不然後面理解會困難</p>
+</div></li>
+<li id="S3.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:347:10-0:347:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I1.i2.p1" class="ltx_para" data-sourcepos="0:347:10-0:347:10">
+<p id="S3.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:347:10-0:347:10">通常是從 <span id="S3.I1.i2.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:347:25-0:347:25">左邊</span> <math id="S3.I1.i2.p1.m1" class="ltx_Math" data-sourcepos="0:347:35-0:347:36" alttext="\implies" display="inline" intent=":literal"><mo stretchy="false">⟹</mo></math> <span id="S3.I1.i2.p1.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:347:48-0:347:48">右邊</span> <math id="S3.I1.i2.p1.m2" class="ltx_Math" data-sourcepos="0:347:58-0:347:59" alttext="\implies" display="inline" intent=":literal"><mo stretchy="false">⟹</mo></math> <span id="S3.I1.i2.p1.1.3" class="ltx_text ltx_font_bold" data-sourcepos="0:347:71-0:347:71">處理</span> 
+<br class="ltx_break" data-sourcepos="0:348:10-0:348:10">不過遇到 <span id="S3.I1.i2.p1.1.4" class="ltx_text ltx_font_bold" data-sourcepos="0:348:25-0:348:25">左邊</span> <math id="S3.I1.i2.p1.m3" class="ltx_Math" data-sourcepos="0:348:35-0:348:36" alttext="\implies" display="inline" intent=":literal"><mo stretchy="false">⟹</mo></math> <span id="S3.I1.i2.p1.1.5" class="ltx_text ltx_font_bold" data-sourcepos="0:348:48-0:348:48">處理</span> <math id="S3.I1.i2.p1.m4" class="ltx_Math" data-sourcepos="0:348:58-0:348:59" alttext="\implies" display="inline" intent=":literal"><mo stretchy="false">⟹</mo></math> <span id="S3.I1.i2.p1.1.6" class="ltx_text ltx_font_bold" data-sourcepos="0:348:71-0:348:71">右邊</span> 需要特別注意。</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS1.SSSx3" class="ltx_subsubsection" data-sourcepos="0:353:1-0:353:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:353:1-0:353:20">題目</h4>
+
+<div id="S3.SS1.SSSx3.p1" class="ltx_para" data-sourcepos="0:355:1-0:358:14">
+<ul id="S3.I2" class="ltx_itemize" data-sourcepos="0:355:1-0:358:14">
+<li id="S3.I2.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:356:12-0:356:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I2.i1.p1" class="ltx_para" data-sourcepos="0:356:12-0:356:12">
+<p id="S3.I2.i1.p1.1" class="ltx_p" data-sourcepos="0:356:12-0:356:12">逆序數對</p>
+</div></li>
+<li id="S3.I2.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:357:12-0:357:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I2.i2.p1" class="ltx_para" data-sourcepos="0:357:12-0:357:12">
+<p id="S3.I2.i2.p1.1" class="ltx_p" data-sourcepos="0:357:12-0:357:12">最近點對</p>
+</div></li>
+</ul>
+</div>
+</section>
+<section id="S3.SS1.SSSx4" class="ltx_subsubsection" data-sourcepos="0:361:1-0:361:24">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:361:1-0:361:24">可延伸的觀念</h4>
+
+<div id="S3.SS1.SSSx4.p1" class="ltx_para" data-sourcepos="0:363:1-0:366:16">
+<ol id="S3.I3" class="ltx_enumerate" data-sourcepos="0:363:1-0:366:16">
+<li id="S3.I3.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:364:12-0:364:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I3.i1.p1" class="ltx_para" data-sourcepos="0:364:12-0:364:12">
+<p id="S3.I3.i1.p1.1" class="ltx_p" data-sourcepos="0:364:12-0:364:12">CDQ分治</p>
+</div></li>
+<li id="S3.I3.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:365:12-0:365:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I3.i2.p1" class="ltx_para" data-sourcepos="0:365:12-0:365:12">
+<p id="S3.I3.i2.p1.1" class="ltx_p" data-sourcepos="0:365:12-0:365:12">整體二分搜</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:370:1-0:370:11"></div>
+</section>
+</section>
+<section id="S3.SS2" class="ltx_subsection" data-sourcepos="0:371:1-0:371:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:371:1-0:371:16"><span class="ltx_tag ltx_tag_subsection">3.2 </span>DP</h3>
+
+<section id="S3.SS2.SSSx1" class="ltx_subsubsection" data-sourcepos="0:372:1-0:372:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:372:1-0:372:22">概念簡述</h4>
+
+<div id="S3.SS2.SSSx1.p1" class="ltx_para" data-sourcepos="0:374:2-0:374:2">
+<p id="S3.SS2.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:374:2-0:374:2">透過把小問題儲存起來，
+讓之後使用的時候可以快速的查詢。
+可以把許多暴搜<math id="S3.SS2.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:376:10-0:376:16" alttext="O(2^{N})" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mn>2</mn><mi>N</mi></msup><mo stretchy="false">)</mo></mrow></mrow></math>變成<math id="S3.SS2.SSSx1.p1.m2" class="ltx_Math" data-sourcepos="0:376:20-0:376:26" alttext="O(N^{K})" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mi>N</mi><mi>K</mi></msup><mo stretchy="false">)</mo></mrow></mrow></math>且<math id="S3.SS2.SSSx1.p1.m3" class="ltx_Math" data-sourcepos="0:376:29-0:376:30" alttext="K" display="inline" intent=":literal"><mi>K</mi></math>為常數</p>
+</div>
+</section>
+<section id="S3.SS2.SSSx2" class="ltx_subsubsection" data-sourcepos="0:378:1-0:378:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:378:1-0:378:22">重要觀念</h4>
+
+<div id="S3.SS2.SSSx2.p1" class="ltx_para" data-sourcepos="0:380:1-0:384:16">
+<ol id="S3.I4" class="ltx_enumerate" data-sourcepos="0:380:1-0:384:16">
+<li id="S3.I4.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:381:12-0:381:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I4.i1.p1" class="ltx_para" data-sourcepos="0:381:12-0:381:12">
+<p id="S3.I4.i1.p1.1" class="ltx_p" data-sourcepos="0:381:12-0:381:12">對於子問題的轉換需要清楚的解釋</p>
+</div></li>
+<li id="S3.I4.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:382:12-0:382:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I4.i2.p1" class="ltx_para" data-sourcepos="0:382:12-0:382:12">
+<p id="S3.I4.i2.p1.1" class="ltx_p" data-sourcepos="0:382:12-0:382:12">重點要放在轉移式上，只要轉移式寫的出來就幾乎解決一切了</p>
+</div></li>
+<li id="S3.I4.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:383:12-0:383:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I4.i3.p1" class="ltx_para" data-sourcepos="0:383:12-0:383:12">
+<p id="S3.I4.i3.p1.1" class="ltx_p" data-sourcepos="0:383:12-0:383:12">對於優化可以先不用那麼急</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS2.SSSx3" class="ltx_subsubsection" data-sourcepos="0:387:1-0:387:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:387:1-0:387:20">題目</h4>
+
+<div id="S3.SS2.SSSx3.p1" class="ltx_para" data-sourcepos="0:389:1-0:400:14">
+<ul id="S3.I5" class="ltx_itemize" data-sourcepos="0:389:1-0:400:14">
+<li id="S3.I5.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:390:12-0:390:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I5.i1.p1" class="ltx_para" data-sourcepos="0:390:12-0:390:12">
+<p id="S3.I5.i1.p1.1" class="ltx_p" data-sourcepos="0:390:12-0:390:12">LIS   最長遞增子序列 <math id="S3.I5.i1.p1.m2" class="ltx_Math" data-sourcepos="0:390:33-0:390:39" alttext="O(N^{2})" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mi>N</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div></li>
+<li id="S3.I5.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:391:12-0:391:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I5.i2.p1" class="ltx_para" data-sourcepos="0:391:12-0:391:12">
+<p id="S3.I5.i2.p1.1" class="ltx_p" data-sourcepos="0:391:12-0:391:12">LCS   最長共同子序列 <math id="S3.I5.i2.p1.m2" class="ltx_Math" data-sourcepos="0:391:33-0:391:39" alttext="O(N^{2})" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mi>N</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div></li>
+<li id="S3.I5.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:393:10-0:393:10"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I5.i3.p1" class="ltx_para" data-sourcepos="0:393:10-0:393:10">
+<p id="S3.I5.i3.p1.1" class="ltx_p" data-sourcepos="0:393:10-0:393:10">背包問題</p>
+<ul id="S3.I5.i3.I1" class="ltx_itemize" data-sourcepos="0:394:1-0:398:22">
+<li id="S3.I5.i3.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:395:20-0:395:20"><span class="ltx_tag ltx_tag_item"><span id="S3.I5.i3.I1.i1.1" class="ltx_text ltx_font_bold">–</span></span> 
+<div id="S3.I5.i3.I1.i1.p1" class="ltx_para" data-sourcepos="0:395:20-0:395:20">
+<p id="S3.I5.i3.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:395:20-0:395:20">0/1背包</p>
+</div></li>
+<li id="S3.I5.i3.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:396:20-0:396:20"><span class="ltx_tag ltx_tag_item"><span id="S3.I5.i3.I1.i2.1" class="ltx_text ltx_font_bold">–</span></span> 
+<div id="S3.I5.i3.I1.i2.p1" class="ltx_para" data-sourcepos="0:396:20-0:396:20">
+<p id="S3.I5.i3.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:396:20-0:396:20">無限背包</p>
+</div></li>
+<li id="S3.I5.i3.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:397:20-0:397:20"><span class="ltx_tag ltx_tag_item"><span id="S3.I5.i3.I1.i3.1" class="ltx_text ltx_font_bold">–</span></span> 
+<div id="S3.I5.i3.I1.i3.p1" class="ltx_para" data-sourcepos="0:397:20-0:397:20">
+<p id="S3.I5.i3.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:397:20-0:397:20">有限背包</p>
+</div></li>
+</ul>
+</div></li>
+<li id="S3.I5.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:399:12-0:399:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I5.i4.p1" class="ltx_para" data-sourcepos="0:399:12-0:399:12">
+<p id="S3.I5.i4.p1.1" class="ltx_p" data-sourcepos="0:399:12-0:399:12">費氏數列和其延伸</p>
+</div></li>
+</ul>
+</div>
+</section>
+<section id="S3.SS2.SSSx4" class="ltx_subsubsection" data-sourcepos="0:403:1-0:403:24">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:403:1-0:403:24">可延伸的觀念</h4>
+
+<div id="S3.SS2.SSSx4.p1" class="ltx_para" data-sourcepos="0:405:1-0:414:16">
+<ol id="S3.I6" class="ltx_enumerate" data-sourcepos="0:405:1-0:414:16">
+<li id="S3.I6.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:406:12-0:406:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I6.i1.p1" class="ltx_para" data-sourcepos="0:406:12-0:406:12">
+<p id="S3.I6.i1.p1.1" class="ltx_p" data-sourcepos="0:406:12-0:406:12">單調對列</p>
+</div></li>
+<li id="S3.I6.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:407:12-0:407:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I6.i2.p1" class="ltx_para" data-sourcepos="0:407:12-0:407:12">
+<p id="S3.I6.i2.p1.1" class="ltx_p" data-sourcepos="0:407:12-0:407:12">斜率優化</p>
+</div></li>
+<li id="S3.I6.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:408:12-0:408:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I6.i3.p1" class="ltx_para" data-sourcepos="0:408:12-0:408:12">
+<p id="S3.I6.i3.p1.1" class="ltx_p" data-sourcepos="0:408:12-0:408:12">狀態壓縮</p>
+</div></li>
+<li id="S3.I6.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:409:12-0:409:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S3.I6.i4.p1" class="ltx_para" data-sourcepos="0:409:12-0:409:12">
+<p id="S3.I6.i4.p1.1" class="ltx_p" data-sourcepos="0:409:12-0:409:12">四邊形優化 (目前會: 50%)</p>
+</div></li>
+<li id="S3.I6.i5" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:410:12-0:410:12"><span class="ltx_tag ltx_tag_item">5.</span> 
+<div id="S3.I6.i5.p1" class="ltx_para" data-sourcepos="0:410:12-0:410:12">
+<p id="S3.I6.i5.p1.1" class="ltx_p" data-sourcepos="0:410:12-0:410:12">Alien優化 (50%)</p>
+</div></li>
+<li id="S3.I6.i6" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:411:12-0:411:12"><span class="ltx_tag ltx_tag_item">6.</span> 
+<div id="S3.I6.i6.p1" class="ltx_para" data-sourcepos="0:411:12-0:411:12">
+<p id="S3.I6.i6.p1.1" class="ltx_p" data-sourcepos="0:411:12-0:411:12">SOS優化 (0%)</p>
+</div></li>
+<li id="S3.I6.i7" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:412:12-0:412:12"><span class="ltx_tag ltx_tag_item">7.</span> 
+<div id="S3.I6.i7.p1" class="ltx_para" data-sourcepos="0:412:12-0:412:12">
+<p id="S3.I6.i7.p1.1" class="ltx_p" data-sourcepos="0:412:12-0:412:12">枚舉子集 (0%)</p>
+</div></li>
+<li id="S3.I6.i8" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:413:12-0:413:12"><span class="ltx_tag ltx_tag_item">8.</span> 
+<div id="S3.I6.i8.p1" class="ltx_para" data-sourcepos="0:413:12-0:413:12">
+<p id="S3.I6.i8.p1.1" class="ltx_p" data-sourcepos="0:413:12-0:413:12">多重背包 (0%)</p>
+</div></li>
+</ol>
+</div>
+</section>
+</section>
+<section id="S3.SS3" class="ltx_subsection" data-sourcepos="0:418:1-0:418:20">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:418:1-0:418:20"><span class="ltx_tag ltx_tag_subsection">3.3 </span>greedy</h3>
+
+<section id="S3.SS3.SSSx1" class="ltx_subsubsection" data-sourcepos="0:419:1-0:419:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:419:1-0:419:22">概念簡述</h4>
+
+<div id="S3.SS3.SSSx1.p1" class="ltx_para" data-sourcepos="0:421:2-0:421:2">
+<p id="S3.SS3.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:421:2-0:421:2">透過每一次都選最好的可能性來大幅度的縮短演算法時間。</p>
+</div>
+</section>
+<section id="S3.SS3.SSSx2" class="ltx_subsubsection" data-sourcepos="0:423:1-0:423:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:423:1-0:423:22">重要觀念</h4>
+
+<div id="S3.SS3.SSSx2.p1" class="ltx_para" data-sourcepos="0:425:1-0:431:16">
+<ol id="S3.I7" class="ltx_enumerate" data-sourcepos="0:425:1-0:431:16">
+<li id="S3.I7.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:427:10-0:427:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I7.i1.p1" class="ltx_para" data-sourcepos="0:427:10-0:427:10">
+<p id="S3.I7.i1.p1.1" class="ltx_p" data-sourcepos="0:427:10-0:427:10">要讓他們學會證明方式(數學歸納法)，
+還有值觀的猜測</p>
+</div></li>
+<li id="S3.I7.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:430:10-0:430:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I7.i2.p1" class="ltx_para" data-sourcepos="0:430:10-0:430:10">
+<p id="S3.I7.i2.p1.1" class="ltx_p" data-sourcepos="0:430:10-0:430:10">讓他們學會如何去轉換問題 (雖然我好像也不太會)</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS3.SSSx3" class="ltx_subsubsection" data-sourcepos="0:434:1-0:434:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:434:1-0:434:20">題目</h4>
+
+<div id="S3.SS3.SSSx3.p1" class="ltx_para" data-sourcepos="0:437:1-0:441:14">
+<ul id="S3.I8" class="ltx_itemize" data-sourcepos="0:437:1-0:441:14">
+<li id="S3.I8.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:438:12-0:438:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I8.i1.p1" class="ltx_para" data-sourcepos="0:438:12-0:438:12">
+<p id="S3.I8.i1.p1.1" class="ltx_p" data-sourcepos="0:438:12-0:438:12">最多不相交線段</p>
+</div></li>
+<li id="S3.I8.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:439:12-0:439:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I8.i2.p1" class="ltx_para" data-sourcepos="0:439:12-0:439:12">
+<p id="S3.I8.i2.p1.1" class="ltx_p" data-sourcepos="0:439:12-0:439:12">排程</p>
+</div></li>
+<li id="S3.I8.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:440:12-0:440:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I8.i3.p1" class="ltx_para" data-sourcepos="0:440:12-0:440:12">
+<p id="S3.I8.i3.p1.1" class="ltx_p" data-sourcepos="0:440:12-0:440:12">和其他經典例題(暫時沒想到)</p>
+</div></li>
+</ul>
+</div>
+</section>
+<section id="S3.SS3.SSSx4" class="ltx_subsubsection" data-sourcepos="0:445:1-0:445:24">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:445:1-0:445:24">可延伸的觀念</h4>
+
+<div id="S3.SS3.SSSx4.p1" class="ltx_para" data-sourcepos="0:447:1-0:450:16">
+<ol id="S3.I9" class="ltx_enumerate" data-sourcepos="0:447:1-0:450:16">
+<li id="S3.I9.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:448:12-0:448:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I9.i1.p1" class="ltx_para" data-sourcepos="0:448:12-0:448:12">
+<p id="S3.I9.i1.p1.1" class="ltx_p" data-sourcepos="0:448:12-0:448:12">最短路徑/最小生成樹</p>
+</div></li>
+<li id="S3.I9.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:449:12-0:449:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I9.i2.p1" class="ltx_para" data-sourcepos="0:449:12-0:449:12">
+<p id="S3.I9.i2.p1.1" class="ltx_p" data-sourcepos="0:449:12-0:449:12">有時候會配合二分搜使用</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:453:1-0:453:11"></div>
+</section>
+</section>
+<section id="S3.SS4" class="ltx_subsection" data-sourcepos="0:454:1-0:454:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:454:1-0:454:21"><span class="ltx_tag ltx_tag_subsection">3.4 </span>DFS/BFS</h3>
+
+<section id="S3.SS4.SSSx1" class="ltx_subsubsection" data-sourcepos="0:456:1-0:456:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:456:1-0:456:22">概念簡述</h4>
+
+<div id="S3.SS4.SSSx1.p1" class="ltx_para" data-sourcepos="0:457:2-0:457:2">
+<p id="S3.SS4.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:457:2-0:457:2">一種對於圖形或樹狀圖搜尋的方式，
+分別有深度優先(DFS)，
+和廣度優先(BFS)</p>
+</div>
+</section>
+<section id="S3.SS4.SSSx2" class="ltx_subsubsection" data-sourcepos="0:462:1-0:462:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:462:1-0:462:22">重要觀念</h4>
+
+<div id="S3.SS4.SSSx2.p1" class="ltx_para" data-sourcepos="0:464:1-0:469:16">
+<ol id="S3.I10" class="ltx_enumerate" data-sourcepos="0:464:1-0:469:16">
+<li id="S3.I10.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:465:12-0:465:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I10.i1.p1" class="ltx_para" data-sourcepos="0:465:12-0:465:12">
+<p id="S3.I10.i1.p1.1" class="ltx_p" data-sourcepos="0:465:12-0:465:12">BFS 通常使用 <span id="S3.I10.i1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:465:34-0:465:34">queue</span> 實作</p>
+</div></li>
+<li id="S3.I10.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:466:12-0:466:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I10.i2.p1" class="ltx_para" data-sourcepos="0:466:12-0:466:12">
+<p id="S3.I10.i2.p1.1" class="ltx_p" data-sourcepos="0:466:12-0:466:12">DFS 通常使用 <span id="S3.I10.i2.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:466:31-0:466:31">遞迴</span> 實作</p>
+</div></li>
+<li id="S3.I10.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:467:12-0:467:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I10.i3.p1" class="ltx_para" data-sourcepos="0:467:12-0:467:12">
+<p id="S3.I10.i3.p1.1" class="ltx_p" data-sourcepos="0:467:12-0:467:12">DFS 如果沒有加上<span id="S3.I10.i3.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:467:33-0:467:33">vis</span>判斷複雜度是以階乘成長的</p>
+</div></li>
+<li id="S3.I10.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:468:12-0:468:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S3.I10.i4.p1" class="ltx_para" data-sourcepos="0:468:12-0:468:12">
+<p id="S3.I10.i4.p1.1" class="ltx_p" data-sourcepos="0:468:12-0:468:12">可能需要用類似動畫的方式來實際模擬一次</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS4.SSSx3" class="ltx_subsubsection" data-sourcepos="0:474:1-0:474:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:474:1-0:474:20">題目</h4>
+
+<div id="S3.SS4.SSSx3.p1" class="ltx_para" data-sourcepos="0:476:1-0:480:14">
+<ul id="S3.I11" class="ltx_itemize" data-sourcepos="0:476:1-0:480:14">
+<li id="S3.I11.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:477:12-0:477:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I11.i1.p1" class="ltx_para" data-sourcepos="0:477:12-0:477:12">
+<p id="S3.I11.i1.p1.1" class="ltx_p" data-sourcepos="0:477:12-0:477:12">數獨</p>
+</div></li>
+<li id="S3.I11.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:478:12-0:478:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I11.i2.p1" class="ltx_para" data-sourcepos="0:478:12-0:478:12">
+<p id="S3.I11.i2.p1.1" class="ltx_p" data-sourcepos="0:478:12-0:478:12">方格圖上的最短路徑</p>
+</div></li>
+<li id="S3.I11.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:479:12-0:479:12"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S3.I11.i3.p1" class="ltx_para" data-sourcepos="0:479:12-0:479:12">
+<p id="S3.I11.i3.p1.1" class="ltx_p" data-sourcepos="0:479:12-0:479:12">圖的直徑</p>
+</div></li>
+</ul>
+</div>
+</section>
+<section id="S3.SS4.SSSx4" class="ltx_subsubsection" data-sourcepos="0:483:1-0:483:25">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:483:1-0:483:25">可以延伸的觀念</h4>
+
+<div id="S3.SS4.SSSx4.p1" class="ltx_para" data-sourcepos="0:485:1-0:489:16">
+<ol id="S3.I12" class="ltx_enumerate" data-sourcepos="0:485:1-0:489:16">
+<li id="S3.I12.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:486:12-0:486:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I12.i1.p1" class="ltx_para" data-sourcepos="0:486:12-0:486:12">
+<p id="S3.I12.i1.p1.1" class="ltx_p" data-sourcepos="0:486:12-0:486:12">拓撲排序</p>
+</div></li>
+<li id="S3.I12.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:487:12-0:487:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I12.i2.p1" class="ltx_para" data-sourcepos="0:487:12-0:487:12">
+<p id="S3.I12.i2.p1.1" class="ltx_p" data-sourcepos="0:487:12-0:487:12">最大二分圖匹配</p>
+</div></li>
+<li id="S3.I12.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:488:12-0:488:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I12.i3.p1" class="ltx_para" data-sourcepos="0:488:12-0:488:12">
+<p id="S3.I12.i3.p1.1" class="ltx_p" data-sourcepos="0:488:12-0:488:12">Tarjan</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:492:1-0:492:11"></div>
+</section>
+</section>
+<section id="S3.SS5" class="ltx_subsection" data-sourcepos="0:493:1-0:493:17">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:493:1-0:493:17"><span class="ltx_tag ltx_tag_subsection">3.5 </span>二分搜</h3>
+
+<section id="S3.SS5.SSSx1" class="ltx_subsubsection" data-sourcepos="0:496:1-0:496:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:496:1-0:496:22">概念簡述</h4>
+
+<div id="S3.SS5.SSSx1.p1" class="ltx_para" data-sourcepos="0:497:2-0:497:2">
+<p id="S3.SS5.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:497:2-0:497:2">對於有單調性的函數可以進行的操作，
+複雜度通常帶有<math id="S3.SS5.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:498:10-0:498:18" alttext="O(logN)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>N</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div>
+</section>
+<section id="S3.SS5.SSSx2" class="ltx_subsubsection" data-sourcepos="0:500:1-0:500:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:500:1-0:500:22">重要觀念</h4>
+
+<div id="S3.SS5.SSSx2.p1" class="ltx_para" data-sourcepos="0:502:1-0:506:16">
+<ol id="S3.I13" class="ltx_enumerate" data-sourcepos="0:502:1-0:506:16">
+<li id="S3.I13.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:503:12-0:503:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I13.i1.p1" class="ltx_para" data-sourcepos="0:503:12-0:503:12">
+<p id="S3.I13.i1.p1.1" class="ltx_p" data-sourcepos="0:503:12-0:503:12">函數需要有<span id="S3.I13.i1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:503:1-0:503:28">單調性</span></p>
+</div></li>
+<li id="S3.I13.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:504:12-0:504:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I13.i2.p1" class="ltx_para" data-sourcepos="0:504:12-0:504:12">
+<p id="S3.I13.i2.p1.1" class="ltx_p" data-sourcepos="0:504:12-0:504:12">需要注意二分的方式，不然很容易無限迴圈</p>
+</div></li>
+<li id="S3.I13.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:505:12-0:505:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I13.i3.p1" class="ltx_para" data-sourcepos="0:505:12-0:505:12">
+<p id="S3.I13.i3.p1.1" class="ltx_p" data-sourcepos="0:505:12-0:505:12">對於陣列已經有實作好的<span id="S3.I13.i3.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:505:43-0:505:43">lower_bound</span>了</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS5.SSSx3" class="ltx_subsubsection" data-sourcepos="0:509:1-0:509:25">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:509:1-0:509:25">可以延伸的觀念</h4>
+
+<div id="S3.SS5.SSSx3.p1" class="ltx_para" data-sourcepos="0:511:1-0:513:16">
+<ol id="S3.I14" class="ltx_enumerate" data-sourcepos="0:511:1-0:513:16">
+<li id="S3.I14.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:512:12-0:512:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I14.i1.p1" class="ltx_para" data-sourcepos="0:512:12-0:512:12">
+<p id="S3.I14.i1.p1.1" class="ltx_p" data-sourcepos="0:512:12-0:512:12">整體二分搜</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:516:1-0:516:11"></div>
+</section>
+</section>
+<section id="S3.SS6" class="ltx_subsection" data-sourcepos="0:517:1-0:517:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:517:1-0:517:16"><span class="ltx_tag ltx_tag_subsection">3.6 </span>應用</h3>
+
+<section id="S3.SS6.SSSx1" class="ltx_subsubsection" data-sourcepos="0:518:1-0:518:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:518:1-0:518:22">概念簡述</h4>
+
+<div id="S3.SS6.SSSx1.p1" class="ltx_para" data-sourcepos="0:519:2-0:519:2">
+<p id="S3.SS6.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:519:2-0:519:2">就純粹想分享我對於一些題目的看法</p>
+</div>
+</section>
+<section id="S3.SS6.SSSx2" class="ltx_subsubsection" data-sourcepos="0:520:1-0:520:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:520:1-0:520:20">題目</h4>
+
+<div id="S3.SS6.SSSx2.p1" class="ltx_para" data-sourcepos="0:522:1-0:527:16">
+<ol id="S3.I15" class="ltx_enumerate" data-sourcepos="0:522:1-0:527:16">
+<li id="S3.I15.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:523:12-0:523:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I15.i1.p1" class="ltx_para" data-sourcepos="0:523:12-0:523:12">
+<p id="S3.I15.i1.p1.1" class="ltx_p" data-sourcepos="0:523:12-0:523:12">2021年學科能力競賽</p>
+</div></li>
+<li id="S3.I15.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:524:12-0:524:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I15.i2.p1" class="ltx_para" data-sourcepos="0:524:12-0:524:12">
+<p id="S3.I15.i2.p1.1" class="ltx_p" data-sourcepos="0:524:12-0:524:12">2022年學可能力競賽( 還不確定，可能我都不會)</p>
+</div></li>
+<li id="S3.I15.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:525:12-0:525:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I15.i3.p1" class="ltx_para" data-sourcepos="0:525:12-0:525:12">
+<p id="S3.I15.i3.p1.1" class="ltx_p" data-sourcepos="0:525:12-0:525:12">Candle</p>
+</div></li>
+<li id="S3.I15.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:526:12-0:526:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S3.I15.i4.p1" class="ltx_para" data-sourcepos="0:526:12-0:526:12">
+<p id="S3.I15.i4.p1.1" class="ltx_p" data-sourcepos="0:526:12-0:526:12">台大入營考A</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS6.SSSx3" class="ltx_subsubsection" data-sourcepos="0:530:1-0:530:25">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:530:1-0:530:25">可以延伸的觀念</h4>
+
+<div id="S3.SS6.SSSx3.p1" class="ltx_para" data-sourcepos="0:531:2-0:531:2">
+<p id="S3.SS6.SSSx3.p1.1" class="ltx_p" data-sourcepos="0:531:2-0:531:2">目前還無法評估</p>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:534:1-0:534:11"></div>
+</section>
+</section>
+<section id="S3.SS7" class="ltx_subsection" data-sourcepos="0:535:1-0:535:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:535:1-0:535:21"><span class="ltx_tag ltx_tag_subsection">3.7 </span>線段樹/BIT</h3>
+
+<section id="S3.SS7.SSSx1" class="ltx_subsubsection" data-sourcepos="0:536:1-0:536:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:536:1-0:536:22">概念簡述</h4>
+
+<section id="S3.SS7.SSSx1.Px1" class="ltx_paragraph" data-sourcepos="0:538:1-0:538:17">
+<h5 class="ltx_title ltx_title_paragraph" data-sourcepos="0:538:1-0:538:17">線段樹</h5>
+
+<div id="S3.SS7.SSSx1.Px1.p1" class="ltx_para" data-sourcepos="0:540:6-0:540:6">
+<p id="S3.SS7.SSSx1.Px1.p1.1" class="ltx_p" data-sourcepos="0:540:6-0:540:6">透過對每兩個小區塊分配一個父親，
+不斷的重複，對小區塊的值做處理，
+直到剩下一個父親(根節點)。</p>
+</div>
+</section>
+<section id="S3.SS7.SSSx1.Px2" class="ltx_paragraph" data-sourcepos="0:545:1-0:545:17">
+<h5 class="ltx_title ltx_title_paragraph" data-sourcepos="0:545:1-0:545:17">BIT</h5>
+
+<div id="S3.SS7.SSSx1.Px2.p1" class="ltx_para" data-sourcepos="0:547:6-0:547:6">
+<p id="S3.SS7.SSSx1.Px2.p1.1" class="ltx_p" data-sourcepos="0:547:6-0:547:6">透過數論的方式來達成近似於線段樹的操作，
+不過對於可以處理的方式有更多的限制。</p>
+</div>
+</section>
+</section>
+<section id="S3.SS7.SSSx2" class="ltx_subsubsection" data-sourcepos="0:552:1-0:552:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:552:1-0:552:22">重要觀念</h4>
+
+<div id="S3.SS7.SSSx2.p1" class="ltx_para" data-sourcepos="0:554:1-0:557:16">
+<ol id="S3.I16" class="ltx_enumerate" data-sourcepos="0:554:1-0:557:16">
+<li id="S3.I16.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:555:13-0:555:13"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I16.i1.p1" class="ltx_para" data-sourcepos="0:555:13-0:555:13">
+<p id="S3.I16.i1.p1.1" class="ltx_p" data-sourcepos="0:555:13-0:555:13">BIT 是有限制的，不能一昧的套用</p>
+</div></li>
+<li id="S3.I16.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:556:12-0:556:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I16.i2.p1" class="ltx_para" data-sourcepos="0:556:12-0:556:12">
+<p id="S3.I16.i2.p1.1" class="ltx_p" data-sourcepos="0:556:12-0:556:12">也需要把遞迴的過程和概念講清楚，不然理解會十分困難</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS7.SSSx3" class="ltx_subsubsection" data-sourcepos="0:560:1-0:560:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:560:1-0:560:20">題目</h4>
+
+<div id="S3.SS7.SSSx3.p1" class="ltx_para" data-sourcepos="0:562:1-0:564:16">
+<ol id="S3.I17" class="ltx_enumerate" data-sourcepos="0:562:1-0:564:16">
+<li id="S3.I17.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:563:12-0:563:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I17.i1.p1" class="ltx_para" data-sourcepos="0:563:12-0:563:12">
+<p id="S3.I17.i1.p1.1" class="ltx_p" data-sourcepos="0:563:12-0:563:12">模板題*N</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS7.SSSx4" class="ltx_subsubsection" data-sourcepos="0:567:1-0:567:25">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:567:1-0:567:25">可以延伸的觀念</h4>
+
+<div id="S3.SS7.SSSx4.p1" class="ltx_para" data-sourcepos="0:569:1-0:578:16">
+<ol id="S3.I18" class="ltx_enumerate" data-sourcepos="0:569:1-0:578:16">
+<li id="S3.I18.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:570:12-0:570:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I18.i1.p1" class="ltx_para" data-sourcepos="0:570:12-0:570:12">
+<p id="S3.I18.i1.p1.1" class="ltx_p" data-sourcepos="0:570:12-0:570:12">指標線段樹</p>
+</div></li>
+<li id="S3.I18.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:571:12-0:571:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I18.i2.p1" class="ltx_para" data-sourcepos="0:571:12-0:571:12">
+<p id="S3.I18.i2.p1.1" class="ltx_p" data-sourcepos="0:571:12-0:571:12">持久化線段樹/BIT</p>
+</div></li>
+<li id="S3.I18.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:572:12-0:572:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I18.i3.p1" class="ltx_para" data-sourcepos="0:572:12-0:572:12">
+<p id="S3.I18.i3.p1.1" class="ltx_p" data-sourcepos="0:572:12-0:572:12">李超線段樹</p>
+</div></li>
+<li id="S3.I18.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:573:12-0:573:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S3.I18.i4.p1" class="ltx_para" data-sourcepos="0:573:12-0:573:12">
+<p id="S3.I18.i4.p1.1" class="ltx_p" data-sourcepos="0:573:12-0:573:12">zkw線段樹(0%)</p>
+</div></li>
+<li id="S3.I18.i5" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:574:12-0:574:12"><span class="ltx_tag ltx_tag_item">5.</span> 
+<div id="S3.I18.i5.p1" class="ltx_para" data-sourcepos="0:574:12-0:574:12">
+<p id="S3.I18.i5.p1.1" class="ltx_p" data-sourcepos="0:574:12-0:574:12">時間線段數(0%)</p>
+</div></li>
+<li id="S3.I18.i6" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:575:12-0:575:12"><span class="ltx_tag ltx_tag_item">6.</span> 
+<div id="S3.I18.i6.p1" class="ltx_para" data-sourcepos="0:575:12-0:575:12">
+<p id="S3.I18.i6.p1.1" class="ltx_p" data-sourcepos="0:575:12-0:575:12">線段數優化建圖(0%)</p>
+</div></li>
+<li id="S3.I18.i7" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:576:12-0:576:12"><span class="ltx_tag ltx_tag_item">7.</span> 
+<div id="S3.I18.i7.p1" class="ltx_para" data-sourcepos="0:576:12-0:576:12">
+<p id="S3.I18.i7.p1.1" class="ltx_p" data-sourcepos="0:576:12-0:576:12">2D線段樹/BIT</p>
+</div></li>
+<li id="S3.I18.i8" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:577:12-0:577:12"><span class="ltx_tag ltx_tag_item">8.</span> 
+<div id="S3.I18.i8.p1" class="ltx_para" data-sourcepos="0:577:12-0:577:12">
+<p id="S3.I18.i8.p1.1" class="ltx_p" data-sourcepos="0:577:12-0:577:12">樹套樹</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:582:1-0:582:11"></div>
+</section>
+</section>
+<section id="S3.SS8" class="ltx_subsection" data-sourcepos="0:585:1-0:585:17">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:585:1-0:585:17"><span class="ltx_tag ltx_tag_subsection">3.8 </span>最短路</h3>
+
+<section id="S3.SS8.SSSx1" class="ltx_subsubsection" data-sourcepos="0:587:1-0:587:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:587:1-0:587:22">概念簡述</h4>
+
+<div id="S3.SS8.SSSx1.p1" class="ltx_para" data-sourcepos="0:588:2-0:588:2">
+<p id="S3.SS8.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:588:2-0:588:2">在一個有向圖或無向途中找出起始點到終點的最近距離
+分別有三種演算法和一種優化法，複雜度分別為<math id="S3.SS8.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:589:24-0:589:60" alttext="O(V^{3}),O(VE),O(E\sim VE),O(VlogE)" display="inline" intent=":literal"><mrow><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mi>V</mi><mn>3</mn></msup><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>V</mi><mo>⁢</mo><mi>E</mi></mrow><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>E</mi><mo>∼</mo><mrow><mi>V</mi><mo>⁢</mo><mi>E</mi></mrow></mrow><mo stretchy="false">)</mo></mrow></mrow><mo>,</mo><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>V</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>E</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></mrow></math></p>
+</div>
+</section>
+<section id="S3.SS8.SSSx2" class="ltx_subsubsection" data-sourcepos="0:591:1-0:591:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:591:1-0:591:22">重要觀念</h4>
+
+<div id="S3.SS8.SSSx2.p1" class="ltx_para" data-sourcepos="0:593:1-0:596:16">
+<ol id="S3.I19" class="ltx_enumerate" data-sourcepos="0:593:1-0:596:16">
+<li id="S3.I19.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:594:12-0:594:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I19.i1.p1" class="ltx_para" data-sourcepos="0:594:12-0:594:12">
+<p id="S3.I19.i1.p1.1" class="ltx_p" data-sourcepos="0:594:12-0:594:12">需要解釋清楚每一個演算法的作用過程</p>
+</div></li>
+<li id="S3.I19.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:595:12-0:595:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I19.i2.p1" class="ltx_para" data-sourcepos="0:595:12-0:595:12">
+<p id="S3.I19.i2.p1.1" class="ltx_p" data-sourcepos="0:595:12-0:595:12">需要讓學員了解每一個演算法的適用範圍</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS8.SSSx3" class="ltx_subsubsection" data-sourcepos="0:599:1-0:599:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:599:1-0:599:20">題目</h4>
+
+<div id="S3.SS8.SSSx3.p1" class="ltx_para" data-sourcepos="0:601:1-0:605:16">
+<ol id="S3.I20" class="ltx_enumerate" data-sourcepos="0:601:1-0:605:16">
+<li id="S3.I20.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:602:12-0:602:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I20.i1.p1" class="ltx_para" data-sourcepos="0:602:12-0:602:12">
+<p id="S3.I20.i1.p1.1" class="ltx_p" data-sourcepos="0:602:12-0:602:12">帶負環的最短路徑</p>
+</div></li>
+<li id="S3.I20.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:603:12-0:603:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I20.i2.p1" class="ltx_para" data-sourcepos="0:603:12-0:603:12">
+<p id="S3.I20.i2.p1.1" class="ltx_p" data-sourcepos="0:603:12-0:603:12">需同時從兩邊開始的最短路徑</p>
+</div></li>
+<li id="S3.I20.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:604:12-0:604:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I20.i3.p1" class="ltx_para" data-sourcepos="0:604:12-0:604:12">
+<p id="S3.I20.i3.p1.1" class="ltx_p" data-sourcepos="0:604:12-0:604:12">模板題*N</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S3.SS8.SSSx4" class="ltx_subsubsection" data-sourcepos="0:608:1-0:608:25">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:608:1-0:608:25">可以延伸的觀念</h4>
+
+<div id="S3.SS8.SSSx4.p1" class="ltx_para" data-sourcepos="0:610:1-0:612:16">
+<ol id="S3.I21" class="ltx_enumerate" data-sourcepos="0:610:1-0:612:16">
+<li id="S3.I21.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:611:12-0:611:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I21.i1.p1" class="ltx_para" data-sourcepos="0:611:12-0:611:12">
+<p id="S3.I21.i1.p1.1" class="ltx_p" data-sourcepos="0:611:12-0:611:12">Dinic(20%)</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:615:1-0:615:11"></div>
+</section>
+</section>
+</section>
+<section id="S4" class="ltx_section" data-sourcepos="0:619:1-0:619:13">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:619:1-0:619:13"><span class="ltx_tag ltx_tag_section">4 </span>選修</h2>
+
+<section id="S4.SS1" class="ltx_subsection" data-sourcepos="0:621:1-0:621:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:621:1-0:621:16"><span class="ltx_tag ltx_tag_subsection">4.1 </span>矩陣</h3>
+
+<section id="S4.SS1.SSSx1" class="ltx_subsubsection" data-sourcepos="0:622:1-0:622:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:622:1-0:622:22">概念簡述</h4>
+
+<div id="S4.SS1.SSSx1.p1" class="ltx_para" data-sourcepos="0:624:2-0:624:2">
+<p id="S4.SS1.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:624:2-0:624:2">原本為高二的課程，
+但是進階班會稍微提到。
+主要會放在矩陣快速冪上。</p>
+</div>
+</section>
+<section id="S4.SS1.SSSx2" class="ltx_subsubsection" data-sourcepos="0:629:1-0:629:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:629:1-0:629:22">重要觀念</h4>
+
+<div id="S4.SS1.SSSx2.p1" class="ltx_para" data-sourcepos="0:631:1-0:635:16">
+<ol id="S4.I1" class="ltx_enumerate" data-sourcepos="0:631:1-0:635:16">
+<li id="S4.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:632:12-0:632:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I1.i1.p1" class="ltx_para" data-sourcepos="0:632:12-0:632:12">
+<p id="S4.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:632:12-0:632:12">矩陣乘法</p>
+</div></li>
+<li id="S4.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:633:12-0:633:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I1.i2.p1" class="ltx_para" data-sourcepos="0:633:12-0:633:12">
+<p id="S4.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:633:12-0:633:12">矩陣的交換律可能不行</p>
+</div></li>
+<li id="S4.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:634:12-0:634:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I1.i3.p1" class="ltx_para" data-sourcepos="0:634:12-0:634:12">
+<p id="S4.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:634:12-0:634:12">快速冪</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S4.SS1.SSSx3" class="ltx_subsubsection" data-sourcepos="0:638:1-0:638:20">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:638:1-0:638:20">題目</h4>
+
+<div id="S4.SS1.SSSx3.p1" class="ltx_para" data-sourcepos="0:640:1-0:642:16">
+<ol id="S4.I2" class="ltx_enumerate" data-sourcepos="0:640:1-0:642:16">
+<li id="S4.I2.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:641:12-0:641:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I2.i1.p1" class="ltx_para" data-sourcepos="0:641:12-0:641:12">
+<p id="S4.I2.i1.p1.1" class="ltx_p" data-sourcepos="0:641:12-0:641:12">費氏數列(矩陣快速冪)</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:644:1-0:644:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS2" class="ltx_subsection" data-sourcepos="0:647:1-0:647:17">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:647:1-0:647:17"><span class="ltx_tag ltx_tag_subsection">4.2 </span>BST</h3>
+
+<section id="S4.SS2.SSSx1" class="ltx_subsubsection" data-sourcepos="0:648:1-0:648:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:648:1-0:648:22">概念簡述</h4>
+
+<div id="S4.SS2.SSSx1.p1" class="ltx_para" data-sourcepos="0:650:13-0:650:13">
+<p id="S4.SS2.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:650:13-0:650:13"><span id="S4.SS2.SSSx1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:650:13-0:650:13">BST</span>是一個很實用的演算法，
+除了可以練習指標的使用之外，
+也可以訓練思考遞迴的能力。</p>
+</div>
+</section>
+<section id="S4.SS2.SSSx2" class="ltx_subsubsection" data-sourcepos="0:655:1-0:655:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:655:1-0:655:22">重要觀念</h4>
+
+<div id="S4.SS2.SSSx2.p1" class="ltx_para" data-sourcepos="0:657:1-0:660:16">
+<ol id="S4.I3" class="ltx_enumerate" data-sourcepos="0:657:1-0:660:16">
+<li id="S4.I3.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:658:12-0:658:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I3.i1.p1" class="ltx_para" data-sourcepos="0:658:12-0:658:12">
+<p id="S4.I3.i1.p1.1" class="ltx_p" data-sourcepos="0:658:12-0:658:12">遞迴過程需仔細想過</p>
+</div></li>
+<li id="S4.I3.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:659:12-0:659:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I3.i2.p1" class="ltx_para" data-sourcepos="0:659:12-0:659:12">
+<p id="S4.I3.i2.p1.1" class="ltx_p" data-sourcepos="0:659:12-0:659:12">在刪除節點的時候需要先把子樹的刪掉</p>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S4.SS2.SSSx3" class="ltx_subsubsection" data-sourcepos="0:663:1-0:663:23">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:663:1-0:663:23">可延伸觀念</h4>
+
+<div id="S4.SS2.SSSx3.p1" class="ltx_para" data-sourcepos="0:665:1-0:670:16">
+<ol id="S4.I4" class="ltx_enumerate" data-sourcepos="0:665:1-0:670:16">
+<li id="S4.I4.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:666:12-0:666:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I4.i1.p1" class="ltx_para" data-sourcepos="0:666:12-0:666:12">
+<p id="S4.I4.i1.p1.1" class="ltx_p" data-sourcepos="0:666:12-0:666:12">逆序數對</p>
+</div></li>
+<li id="S4.I4.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:667:12-0:667:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I4.i2.p1" class="ltx_para" data-sourcepos="0:667:12-0:667:12">
+<p id="S4.I4.i2.p1.1" class="ltx_p" data-sourcepos="0:667:12-0:667:12">線段樹</p>
+</div></li>
+<li id="S4.I4.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:668:12-0:668:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I4.i3.p1" class="ltx_para" data-sourcepos="0:668:12-0:668:12">
+<p id="S4.I4.i3.p1.1" class="ltx_p" data-sourcepos="0:668:12-0:668:12">Treap</p>
+</div></li>
+<li id="S4.I4.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:669:12-0:669:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S4.I4.i4.p1" class="ltx_para" data-sourcepos="0:669:12-0:669:12">
+<p id="S4.I4.i4.p1.1" class="ltx_p" data-sourcepos="0:669:12-0:669:12">map/set</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:672:1-0:672:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS3" class="ltx_subsection" data-sourcepos="0:675:1-0:675:18">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:675:1-0:675:18"><span class="ltx_tag ltx_tag_subsection">4.3 </span>字串算法</h3>
+
+<section id="S4.SS3.SSSx1" class="ltx_subsubsection" data-sourcepos="0:676:1-0:676:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:676:1-0:676:22">概念簡述</h4>
+
+<div id="S4.SS3.SSSx1.p1" class="ltx_para" data-sourcepos="0:677:2-0:677:2">
+<p id="S4.SS3.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:677:2-0:677:2">字串算法十分的繁雜</p>
+<ol id="S4.I5" class="ltx_enumerate" data-sourcepos="0:679:1-0:687:16">
+<li id="S4.I5.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:680:12-0:680:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I5.i1.p1" class="ltx_para" data-sourcepos="0:680:12-0:680:12">
+<p id="S4.I5.i1.p1.1" class="ltx_p" data-sourcepos="0:680:12-0:680:12">KMP</p>
+</div></li>
+<li id="S4.I5.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:681:12-0:681:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I5.i2.p1" class="ltx_para" data-sourcepos="0:681:12-0:681:12">
+<p id="S4.I5.i2.p1.1" class="ltx_p" data-sourcepos="0:681:12-0:681:12">Trie</p>
+</div></li>
+<li id="S4.I5.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:682:12-0:682:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I5.i3.p1" class="ltx_para" data-sourcepos="0:682:12-0:682:12">
+<p id="S4.I5.i3.p1.1" class="ltx_p" data-sourcepos="0:682:12-0:682:12">Zvalue</p>
+</div></li>
+<li id="S4.I5.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:683:12-0:683:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S4.I5.i4.p1" class="ltx_para" data-sourcepos="0:683:12-0:683:12">
+<p id="S4.I5.i4.p1.1" class="ltx_p" data-sourcepos="0:683:12-0:683:12">回文</p>
+</div></li>
+<li id="S4.I5.i5" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:684:12-0:684:12"><span class="ltx_tag ltx_tag_item">5.</span> 
+<div id="S4.I5.i5.p1" class="ltx_para" data-sourcepos="0:684:12-0:684:12">
+<p id="S4.I5.i5.p1.1" class="ltx_p" data-sourcepos="0:684:12-0:684:12">AC自動機(0%)</p>
+</div></li>
+<li id="S4.I5.i6" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:685:12-0:685:12"><span class="ltx_tag ltx_tag_item">6.</span> 
+<div id="S4.I5.i6.p1" class="ltx_para" data-sourcepos="0:685:12-0:685:12">
+<p id="S4.I5.i6.p1.1" class="ltx_p" data-sourcepos="0:685:12-0:685:12">回文自動機</p>
+</div></li>
+<li id="S4.I5.i7" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:686:12-0:686:12"><span class="ltx_tag ltx_tag_item">7.</span> 
+<div id="S4.I5.i7.p1" class="ltx_para" data-sourcepos="0:686:12-0:686:12">
+<p id="S4.I5.i7.p1.1" class="ltx_p" data-sourcepos="0:686:12-0:686:12">後綴數組(0%)</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:689:1-0:689:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS4" class="ltx_subsection" data-sourcepos="0:691:1-0:691:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:691:1-0:691:21"><span class="ltx_tag ltx_tag_subsection">4.4 </span>LCA/倍增法</h3>
+
+<section id="S4.SS4.SSSx1" class="ltx_subsubsection" data-sourcepos="0:692:1-0:692:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:692:1-0:692:22">概念簡述</h4>
+
+<div id="S4.SS4.SSSx1.p1" class="ltx_para" data-sourcepos="0:694:2-0:694:2">
+<p id="S4.SS4.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:694:2-0:694:2">可以在<math id="S4.SS4.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:694:6-0:694:14" alttext="O(nlogn)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>n</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>n</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math>時間預處理，
+然後<math id="S4.SS4.SSSx1.p1.m2" class="ltx_Math" data-sourcepos="0:695:5-0:695:12" alttext="O(logn)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>n</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math>的時間獲得<math id="S4.SS4.SSSx1.p1.m3" class="ltx_Math" data-sourcepos="0:695:19-0:695:22" alttext="LCA" display="inline" intent=":literal"><mrow><mi>L</mi><mo>⁢</mo><mi>C</mi><mo>⁢</mo><mi>A</mi></mrow></math>。</p>
+</div>
+<div id="S4.SS4.SSSx1.p2" class="ltx_para" data-sourcepos="0:697:2-0:697:2">
+<p id="S4.SS4.SSSx1.p2.1" class="ltx_p" data-sourcepos="0:697:2-0:697:2">通常會先使用<span id="S4.SS4.SSSx1.p2.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:697:19-0:697:19">DFS</span>來獲得每個節點的進入時間和離開時間(<math id="S4.SS4.SSSx1.p2.m1" class="ltx_Math" data-sourcepos="0:697:39-0:697:50" alttext="T_{i}n,T_{o}ut" display="inline" intent=":literal"><mrow><mrow><msub><mi>T</mi><mi>i</mi></msub><mo>⁢</mo><mi>n</mi></mrow><mo>,</mo><mrow><msub><mi>T</mi><mi>o</mi></msub><mo>⁢</mo><mi>u</mi><mo>⁢</mo><mi>t</mi></mrow></mrow></math>)，
+之後就可以<math id="S4.SS4.SSSx1.p2.m2" class="ltx_Math" data-sourcepos="0:698:8-0:698:12" alttext="O(1)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mn>1</mn><mo stretchy="false">)</mo></mrow></mrow></math>判斷兩個節點的祖先關係。</p>
+</div>
+</section>
+<section id="S4.SS4.SSSx2" class="ltx_subsubsection" data-sourcepos="0:701:1-0:701:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:701:1-0:701:22">重要觀念</h4>
+
+<div id="S4.SS4.SSSx2.p1" class="ltx_para" data-sourcepos="0:703:1-0:706:16">
+<ol id="S4.I6" class="ltx_enumerate" data-sourcepos="0:703:1-0:706:16">
+<li id="S4.I6.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:704:12-0:704:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I6.i1.p1" class="ltx_para" data-sourcepos="0:704:12-0:704:12">
+<p id="S4.I6.i1.p1.1" class="ltx_p" data-sourcepos="0:704:12-0:704:12">對於次方的處理需小心</p>
+</div></li>
+<li id="S4.I6.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:705:12-0:705:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I6.i2.p1" class="ltx_para" data-sourcepos="0:705:12-0:705:12">
+<p id="S4.I6.i2.p1.1" class="ltx_p" data-sourcepos="0:705:12-0:705:12">如何判斷是否為子孫關係</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:709:1-0:709:11"></div>
+</section>
+</section>
+<section id="S4.SS5" class="ltx_subsection" data-sourcepos="0:712:1-0:712:19">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:712:1-0:712:19"><span class="ltx_tag ltx_tag_subsection">4.5 </span>Treap</h3>
+
+<section id="S4.SS5.SSSx1" class="ltx_subsubsection" data-sourcepos="0:713:1-0:713:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:713:1-0:713:22">概念簡述</h4>
+
+<div id="S4.SS5.SSSx1.p1" class="ltx_para" data-sourcepos="0:714:2-0:714:2">
+<p id="S4.SS5.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:714:2-0:714:2">是一個實務上不實用但在競賽上很好用的東西，
+透過一些隨機的方式來讓二元樹的操作複雜度為<math id="S4.SS5.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:715:24-0:715:29" alttext="logn" display="inline" intent=":literal"><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>n</mi></mrow></math>
+透過<span id="S4.SS5.SSSx1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:716:21-0:716:21">fhq treap</span>也可以做到許多線段樹做不到的事情(e.g.區間翻轉)</p>
+</div>
+</section>
+<section id="S4.SS5.SSSx2" class="ltx_subsubsection" data-sourcepos="0:718:1-0:718:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:718:1-0:718:22">重要觀念</h4>
+
+<div id="S4.SS5.SSSx2.p1" class="ltx_para" data-sourcepos="0:720:1-0:730:16">
+<ol id="S4.I7" class="ltx_enumerate" data-sourcepos="0:720:1-0:730:16">
+<li id="S4.I7.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:722:10-0:722:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I7.i1.p1" class="ltx_para" data-sourcepos="0:722:10-0:722:10">
+<p id="S4.I7.i1.p1.1" class="ltx_p" data-sourcepos="0:722:10-0:722:10">對於複雜度的計算十分困難</p>
+</div></li>
+<li id="S4.I7.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:724:10-0:724:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I7.i2.p1" class="ltx_para" data-sourcepos="0:724:10-0:724:10">
+<p id="S4.I7.i2.p1.1" class="ltx_p" data-sourcepos="0:724:10-0:724:10">merge、split函式一定需要仔細思考</p>
+</div></li>
+<li id="S4.I7.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:726:10-0:726:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I7.i3.p1" class="ltx_para" data-sourcepos="0:726:10-0:726:10">
+<p id="S4.I7.i3.p1.1" class="ltx_p" data-sourcepos="0:726:10-0:726:10">需要非常精熟指標，
+要不然很容易以為他每個操作為<math id="S4.I7.i3.p1.m1" class="ltx_Math" data-sourcepos="0:727:25-0:727:29" alttext="O(N)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mi>N</mi><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div></li>
+<li id="S4.I7.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:729:10-0:729:10"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S4.I7.i4.p1" class="ltx_para" data-sourcepos="0:729:10-0:729:10">
+<p id="S4.I7.i4.p1.1" class="ltx_p" data-sourcepos="0:729:10-0:729:10">在 node 為 <span id="S4.I7.i4.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:729:31-0:729:31">null</span> 的時候不能進行操作</p>
+</div></li>
+</ol>
+</div>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:733:1-0:733:11"></div>
+</section>
+</section>
+<section id="S4.SS6" class="ltx_subsection" data-sourcepos="0:736:1-0:736:17">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:736:1-0:736:17"><span class="ltx_tag ltx_tag_subsection">4.6 </span>DSU</h3>
+
+<section id="S4.SS6.SSSx1" class="ltx_subsubsection" data-sourcepos="0:737:1-0:737:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:737:1-0:737:22">概念簡述</h4>
+
+<div id="S4.SS6.SSSx1.p1" class="ltx_para" data-sourcepos="0:738:2-0:738:2">
+<p id="S4.SS6.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:738:2-0:738:2">可以動態判斷分組結果的演算法，
+透過維護<span id="S4.SS6.SSSx1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:739:20-0:739:20">father</span>陣列來獲得較好的複雜度。
+使用路徑壓縮或啟發式合併可以得到<math id="S4.SS6.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:740:19-0:740:26" alttext="O(logn)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>n</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math>的搜尋時間
+如果同時使用可以得到偽線性複雜度。</p>
+</div>
+</section>
+<section id="S4.SS6.SSSx2" class="ltx_subsubsection" data-sourcepos="0:743:1-0:743:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:743:1-0:743:22">重要觀念</h4>
+
+<div id="S4.SS6.SSSx2.p1" class="ltx_para" data-sourcepos="0:745:1-0:752:16">
+<ol id="S4.I8" class="ltx_enumerate" data-sourcepos="0:745:1-0:752:16">
+<li id="S4.I8.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:747:10-0:747:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I8.i1.p1" class="ltx_para" data-sourcepos="0:747:10-0:747:10">
+<p id="S4.I8.i1.p1.1" class="ltx_p" data-sourcepos="0:747:10-0:747:10">啟發式合併的原理</p>
+</div></li>
+<li id="S4.I8.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:749:10-0:749:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I8.i2.p1" class="ltx_para" data-sourcepos="0:749:10-0:749:10">
+<p id="S4.I8.i2.p1.1" class="ltx_p" data-sourcepos="0:749:10-0:749:10">路徑壓縮的正確性</p>
+</div></li>
+<li id="S4.I8.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:751:10-0:751:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I8.i3.p1" class="ltx_para" data-sourcepos="0:751:10-0:751:10">
+<p id="S4.I8.i3.p1.1" class="ltx_p" data-sourcepos="0:751:10-0:751:10">持久化時需要注意的事項</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:754:1-0:754:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS7" class="ltx_subsection" data-sourcepos="0:756:1-0:756:19">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:756:1-0:756:19"><span class="ltx_tag ltx_tag_subsection">4.7 </span>最小生成樹</h3>
+
+<section id="S4.SS7.SSSx1" class="ltx_subsubsection" data-sourcepos="0:757:1-0:757:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:757:1-0:757:22">概念簡述</h4>
+
+<div id="S4.SS7.SSSx1.p1" class="ltx_para" data-sourcepos="0:758:2-0:758:2">
+<p id="S4.SS7.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:758:2-0:758:2">找到一個連接所有點的樹且讓邊的權重最小。</p>
+</div>
+</section>
+<section id="S4.SS7.SSSx2" class="ltx_subsubsection" data-sourcepos="0:760:1-0:760:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:760:1-0:760:22">重要觀念</h4>
+
+<div id="S4.SS7.SSSx2.p1" class="ltx_para" data-sourcepos="0:762:1-0:769:16">
+<ol id="S4.I9" class="ltx_enumerate" data-sourcepos="0:762:1-0:769:16">
+<li id="S4.I9.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:764:10-0:764:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I9.i1.p1" class="ltx_para" data-sourcepos="0:764:10-0:764:10">
+<p id="S4.I9.i1.p1.1" class="ltx_p" data-sourcepos="0:764:10-0:764:10">使用<span id="S4.I9.i1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:764:23-0:764:23">DSU</span>的方式</p>
+</div></li>
+<li id="S4.I9.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:766:10-0:766:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I9.i2.p1" class="ltx_para" data-sourcepos="0:766:10-0:766:10">
+<p id="S4.I9.i2.p1.1" class="ltx_p" data-sourcepos="0:766:10-0:766:10">和最短路徑的差別</p>
+</div></li>
+<li id="S4.I9.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:768:10-0:768:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I9.i3.p1" class="ltx_para" data-sourcepos="0:768:10-0:768:10">
+<p id="S4.I9.i3.p1.1" class="ltx_p" data-sourcepos="0:768:10-0:768:10">次小生成樹如何做</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:771:1-0:771:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS8" class="ltx_subsection" data-sourcepos="0:776:1-0:776:18">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:776:1-0:776:18"><span class="ltx_tag ltx_tag_subsection">4.8 </span>單調隊列</h3>
+
+<section id="S4.SS8.SSSx1" class="ltx_subsubsection" data-sourcepos="0:777:1-0:777:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:777:1-0:777:22">概念簡述</h4>
+
+<div id="S4.SS8.SSSx1.p1" class="ltx_para" data-sourcepos="0:778:2-0:778:2">
+<p id="S4.SS8.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:778:2-0:778:2">一種<span id="S4.SS8.SSSx1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:778:14-0:778:14">DP</span>的優化方式，
+相較於斜率優化、四邊形優化、Aliens 優化 簡單了需多，
+只要會概念，
+實作起來並不困難。</p>
+</div>
+</section>
+<section id="S4.SS8.SSSx2" class="ltx_subsubsection" data-sourcepos="0:783:1-0:783:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:783:1-0:783:22">重要觀念</h4>
+
+<div id="S4.SS8.SSSx2.p1" class="ltx_para" data-sourcepos="0:785:1-0:792:16">
+<ol id="S4.I10" class="ltx_enumerate" data-sourcepos="0:785:1-0:792:16">
+<li id="S4.I10.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:787:10-0:787:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I10.i1.p1" class="ltx_para" data-sourcepos="0:787:10-0:787:10">
+<p id="S4.I10.i1.p1.1" class="ltx_p" data-sourcepos="0:787:10-0:787:10">如何維護好單調性</p>
+</div></li>
+<li id="S4.I10.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:789:10-0:789:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I10.i2.p1" class="ltx_para" data-sourcepos="0:789:10-0:789:10">
+<p id="S4.I10.i2.p1.1" class="ltx_p" data-sourcepos="0:789:10-0:789:10">如何判斷出單調性</p>
+</div></li>
+<li id="S4.I10.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:791:10-0:791:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I10.i3.p1" class="ltx_para" data-sourcepos="0:791:10-0:791:10">
+<p id="S4.I10.i3.p1.1" class="ltx_p" data-sourcepos="0:791:10-0:791:10">實作需要注意的小細節</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:794:1-0:794:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS9" class="ltx_subsection" data-sourcepos="0:797:1-0:797:19">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:797:1-0:797:19"><span class="ltx_tag ltx_tag_subsection">4.9 </span>向量/凸包</h3>
+
+<section id="S4.SS9.SSSx1" class="ltx_subsubsection" data-sourcepos="0:798:1-0:798:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:798:1-0:798:22">概念簡述</h4>
+
+<div id="S4.SS9.SSSx1.p1" class="ltx_para" data-sourcepos="0:800:2-0:800:2">
+<p id="S4.SS9.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:800:2-0:800:2">計算幾何，
+就滿滿的數學。</p>
+</div>
+</section>
+<section id="S4.SS9.SSSx2" class="ltx_subsubsection" data-sourcepos="0:803:1-0:803:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:803:1-0:803:22">重要觀念</h4>
+
+<div id="S4.SS9.SSSx2.p1" class="ltx_para" data-sourcepos="0:805:1-0:808:16">
+<ol id="S4.I11" class="ltx_enumerate" data-sourcepos="0:805:1-0:808:16">
+<li id="S4.I11.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:807:10-0:807:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I11.i1.p1" class="ltx_para" data-sourcepos="0:807:10-0:807:10">
+<p id="S4.I11.i1.p1.1" class="ltx_p" data-sourcepos="0:807:10-0:807:10">對於向量運算的熟悉度</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:810:1-0:810:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS10" class="ltx_subsection" data-sourcepos="0:813:1-0:813:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:813:1-0:813:16"><span class="ltx_tag ltx_tag_subsection">4.10 </span>莫隊</h3>
+
+<section id="S4.SS10.SSSx1" class="ltx_subsubsection" data-sourcepos="0:814:1-0:814:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:814:1-0:814:22">概念簡述</h4>
+
+<div id="S4.SS10.SSSx1.p1" class="ltx_para" data-sourcepos="0:815:2-0:815:2">
+<p id="S4.SS10.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:815:2-0:815:2">一種離線的演算法，
+可以透過對詢問進行分塊跟排序來得到較好的複雜度，
+也可以處理帶修改的情況</p>
+</div>
+</section>
+<section id="S4.SS10.SSSx2" class="ltx_subsubsection" data-sourcepos="0:818:1-0:818:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:818:1-0:818:22">重要觀念</h4>
+
+<div id="S4.SS10.SSSx2.p1" class="ltx_para" data-sourcepos="0:820:1-0:827:16">
+<ol id="S4.I12" class="ltx_enumerate" data-sourcepos="0:820:1-0:827:16">
+<li id="S4.I12.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:822:10-0:822:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I12.i1.p1" class="ltx_para" data-sourcepos="0:822:10-0:822:10">
+<p id="S4.I12.i1.p1.1" class="ltx_p" data-sourcepos="0:822:10-0:822:10">對於複雜度的證明</p>
+</div></li>
+<li id="S4.I12.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:824:10-0:824:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I12.i2.p1" class="ltx_para" data-sourcepos="0:824:10-0:824:10">
+<p id="S4.I12.i2.p1.1" class="ltx_p" data-sourcepos="0:824:10-0:824:10">需要注意的事情( e.g. 要把詢問排序回來)</p>
+</div></li>
+<li id="S4.I12.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:826:10-0:826:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I12.i3.p1" class="ltx_para" data-sourcepos="0:826:10-0:826:10">
+<p id="S4.I12.i3.p1.1" class="ltx_p" data-sourcepos="0:826:10-0:826:10">在轉移的時候的先後順序</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:829:1-0:829:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS11" class="ltx_subsection" data-sourcepos="0:832:1-0:832:22">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:832:1-0:832:22"><span class="ltx_tag ltx_tag_subsection">4.11 </span>整體二分搜(毒)</h3>
+
+<section id="S4.SS11.SSSx1" class="ltx_subsubsection" data-sourcepos="0:833:1-0:833:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:833:1-0:833:22">概念簡述</h4>
+
+<div id="S4.SS11.SSSx1.p1" class="ltx_para" data-sourcepos="0:834:2-0:834:2">
+<p id="S4.SS11.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:834:2-0:834:2">和<span id="S4.SS11.SSSx1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:834:17-0:834:17">CDQ 分治</span>十分類似，
+是比較難解釋清楚的演算法，
+因為已經被基礎的二分搜定下了觀念，
+對於整體不太能想像。</p>
+</div>
+<div id="S4.SS11.SSSx1.p2" class="ltx_para" data-sourcepos="0:839:2-0:839:2">
+<p id="S4.SS11.SSSx1.p2.1" class="ltx_p" data-sourcepos="0:839:2-0:839:2">也是一個離線算法，
+對於帶修改的資料也比較能夠去應付</p>
+</div>
+</section>
+<section id="S4.SS11.SSSx2" class="ltx_subsubsection" data-sourcepos="0:841:1-0:841:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:841:1-0:841:22">重要觀念</h4>
+
+<div id="S4.SS11.SSSx2.p1" class="ltx_para" data-sourcepos="0:843:1-0:849:16">
+<ol id="S4.I13" class="ltx_enumerate" data-sourcepos="0:843:1-0:849:16">
+<li id="S4.I13.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:845:10-0:845:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I13.i1.p1" class="ltx_para" data-sourcepos="0:845:10-0:845:10">
+<p id="S4.I13.i1.p1.1" class="ltx_p" data-sourcepos="0:845:10-0:845:10">是如何把詢問分成左右兩遍的，
+和如何維持左右兩區間的順序。</p>
+</div></li>
+<li id="S4.I13.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:848:10-0:848:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I13.i2.p1" class="ltx_para" data-sourcepos="0:848:10-0:848:10">
+<p id="S4.I13.i2.p1.1" class="ltx_p" data-sourcepos="0:848:10-0:848:10">對於修改操作如何實作</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:851:1-0:851:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS12" class="ltx_subsection" data-sourcepos="0:854:1-0:854:19">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:854:1-0:854:19"><span class="ltx_tag ltx_tag_subsection">4.12 </span>CDQ分治</h3>
+
+<section id="S4.SS12.SSSx1" class="ltx_subsubsection" data-sourcepos="0:855:1-0:855:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:855:1-0:855:22">概念簡述</h4>
+
+<div id="S4.SS12.SSSx1.p1" class="ltx_para" data-sourcepos="0:857:2-0:857:2">
+<p id="S4.SS12.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:857:2-0:857:2">分治的一些特殊用法。
+通常用於離線算法。
+有時也可以把<math id="S4.SS12.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:859:9-0:859:15" alttext="O(N^{2})" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><msup><mi>N</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow></mrow></math>的<span id="S4.SS12.SSSx1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:859:27-0:859:27">DP</span>變成<math id="S4.SS12.SSSx1.p1.m2" class="ltx_Math" data-sourcepos="0:859:31-0:859:39" alttext="O(Nlogn)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>N</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>n</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div>
+</section>
+<section id="S4.SS12.SSSx2" class="ltx_subsubsection" data-sourcepos="0:861:1-0:861:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:861:1-0:861:22">重要觀念</h4>
+
+<div id="S4.SS12.SSSx2.p1" class="ltx_para" data-sourcepos="0:863:1-0:868:16">
+<ol id="S4.I14" class="ltx_enumerate" data-sourcepos="0:863:1-0:868:16">
+<li id="S4.I14.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:865:10-0:865:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I14.i1.p1" class="ltx_para" data-sourcepos="0:865:10-0:865:10">
+<p id="S4.I14.i1.p1.1" class="ltx_p" data-sourcepos="0:865:10-0:865:10">對於分治的基礎理解</p>
+</div></li>
+<li id="S4.I14.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:867:10-0:867:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I14.i2.p1" class="ltx_para" data-sourcepos="0:867:10-0:867:10">
+<p id="S4.I14.i2.p1.1" class="ltx_p" data-sourcepos="0:867:10-0:867:10">處理左右區間的順序</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:870:1-0:870:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS13" class="ltx_subsection" data-sourcepos="0:873:1-0:873:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:873:1-0:873:21"><span class="ltx_tag ltx_tag_subsection">4.13 </span>神奇的類二元樹</h3>
+
+<section id="S4.SS13.SSSx1" class="ltx_subsubsection" data-sourcepos="0:874:1-0:874:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:874:1-0:874:22">概念簡述</h4>
+
+<div id="S4.SS13.SSSx1.p1" class="ltx_para" data-sourcepos="0:875:2-0:875:2">
+<p id="S4.SS13.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:875:2-0:875:2">這是我某天突發起想出來的資料結構，
+主要透過位元運算來時做
+複雜度為<math id="S4.SS13.SSSx1.p1.m1" class="ltx_Math" data-sourcepos="0:877:7-0:877:17" alttext="O(nlog^{2}C)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>n</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><msup><mi>g</mi><mn>2</mn></msup><mo>⁢</mo><mi>C</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math>或著<math id="S4.SS13.SSSx1.p1.m2" class="ltx_Math" data-sourcepos="0:877:21-0:877:38" alttext="O(nlogCloglogC)" display="inline" intent=":literal"><mrow><mi>O</mi><mo>⁡</mo><mrow><mo stretchy="false">(</mo><mrow><mi>n</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>C</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>l</mi><mo>⁢</mo><mi>o</mi><mo>⁢</mo><mi>g</mi><mo>⁢</mo><mi>C</mi></mrow><mo stretchy="false">)</mo></mrow></mrow></math></p>
+</div>
+</section>
+<section id="S4.SS13.SSSx2" class="ltx_subsubsection" data-sourcepos="0:878:1-0:878:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:878:1-0:878:22">重要觀念</h4>
+
+<div id="S4.SS13.SSSx2.p1" class="ltx_para" data-sourcepos="0:880:1-0:887:16">
+<ol id="S4.I15" class="ltx_enumerate" data-sourcepos="0:880:1-0:887:16">
+<li id="S4.I15.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:882:10-0:882:10"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I15.i1.p1" class="ltx_para" data-sourcepos="0:882:10-0:882:10">
+<p id="S4.I15.i1.p1.1" class="ltx_p" data-sourcepos="0:882:10-0:882:10">對於位元運算的觀念</p>
+</div></li>
+<li id="S4.I15.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:884:10-0:884:10"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I15.i2.p1" class="ltx_para" data-sourcepos="0:884:10-0:884:10">
+<p id="S4.I15.i2.p1.1" class="ltx_p" data-sourcepos="0:884:10-0:884:10">對於完美二元樹的理解</p>
+</div></li>
+<li id="S4.I15.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:886:10-0:886:10"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I15.i3.p1" class="ltx_para" data-sourcepos="0:886:10-0:886:10">
+<p id="S4.I15.i3.p1.1" class="ltx_p" data-sourcepos="0:886:10-0:886:10">「億」點點的數論</p>
+</div></li>
+</ol>
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:889:1-0:889:11"></div>
+</div>
+</section>
+</section>
+<section id="S4.SS14" class="ltx_subsection" data-sourcepos="0:892:1-0:892:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:892:1-0:892:21"><span class="ltx_tag ltx_tag_subsection">4.14 </span>SCC/BCC</h3>
+
+<div id="S4.SS14.p1" class="ltx_para" data-sourcepos="0:893:2-0:893:2">
+<p id="S4.SS14.p1.1" class="ltx_p" data-sourcepos="0:893:2-0:893:2">分別為點雙連通分量和邊雙連通分量。</p>
+</div>
+<section id="S4.SS14.SSSx1" class="ltx_subsubsection" data-sourcepos="0:895:1-0:895:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:895:1-0:895:22">概念簡述</h4>
+
+<div id="S4.SS14.SSSx1.p1" class="ltx_para" data-sourcepos="0:896:2-0:896:2">
+<p id="S4.SS14.SSSx1.p1.1" class="ltx_p" data-sourcepos="0:896:2-0:896:2">可能不太能簡述，
+因為需要涉及的知識有些多</p>
+</div>
+</section>
+<section id="S4.SS14.SSSx2" class="ltx_subsubsection" data-sourcepos="0:898:1-0:898:22">
+<h4 class="ltx_title ltx_title_subsubsection" data-sourcepos="0:898:1-0:898:22">重要觀念</h4>
+
+<div id="S4.SS14.SSSx2.p1" class="ltx_para" data-sourcepos="0:900:1-0:905:16">
+<ol id="S4.I16" class="ltx_enumerate" data-sourcepos="0:900:1-0:905:16">
+<li id="S4.I16.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:901:18-0:901:18"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S4.I16.i1.p1" class="ltx_para" data-sourcepos="0:901:1-0:901:28">
+<p id="S4.I16.i1.p1.1" class="ltx_p" data-sourcepos="0:901:1-0:901:28"><span id="S4.I16.i1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:901:1-0:901:28">DFS tree</span></p>
+</div></li>
+<li id="S4.I16.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:902:12-0:902:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S4.I16.i2.p1" class="ltx_para" data-sourcepos="0:902:12-0:902:12">
+<p id="S4.I16.i2.p1.1" class="ltx_p" data-sourcepos="0:902:12-0:902:12">圖的連通性</p>
+</div></li>
+<li id="S4.I16.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:903:12-0:903:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S4.I16.i3.p1" class="ltx_para" data-sourcepos="0:903:12-0:903:12">
+<p id="S4.I16.i3.p1.1" class="ltx_p" data-sourcepos="0:903:12-0:903:12">點雙連通分量，邊雙連通分量</p>
+</div></li>
+<li id="S4.I16.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:904:12-0:904:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S4.I16.i4.p1" class="ltx_para" data-sourcepos="0:904:12-0:904:12">
+<p id="S4.I16.i4.p1.1" class="ltx_p" data-sourcepos="0:904:12-0:904:12">Tarjan</p>
+</div></li>
+</ol>
+</div>
+</section>
+</section>
+</section>
+<section id="S5" class="ltx_section" data-sourcepos="0:909:1-0:909:13">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:909:1-0:909:13"><span class="ltx_tag ltx_tag_section">5 </span>結語</h2>
+
+<div id="S5.p1" class="ltx_para" data-sourcepos="0:910:2-0:910:2">
+<p id="S5.p1.1" class="ltx_p" data-sourcepos="0:910:2-0:910:2">希望在一年之後，
+程設班能獲得的不僅僅是對於c++的知識，
+還可以學到思考的方式，
+培養對於思考的熱情，
+最後覺得參加程設班是值得的。</p>
+</div>
+<div id="S5.p2" class="ltx_para" data-sourcepos="0:916:2-0:916:2">
+<p id="S5.p2.1" class="ltx_p" data-sourcepos="0:916:2-0:916:2">而在教學的過程中，
+這份課程規劃也會持續不斷的更新，
+之後可能也會在這份講義加一下每個演算法學員的理解難度，
+和為每個演算法加一些<span id="S5.p2.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:919:23-0:919:23">流程圖</span>和<span id="S5.p2.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:919:36-0:919:36">虛擬碼</span>來表示整個的架構。
+就看我的肝可以走到哪裡就做到哪裡。</p>
+</div>
+</section>
+</article>
+<!-- -->
+<p><a href="https://hackmd.io/hPCBQdOFSoOcFnaARTYCJw" target="_blank" rel="noopener noreferrer" class="">https://hackmd.io/hPCBQdOFSoOcFnaARTYCJw</a></p>
+<p><a href="https://drive.google.com/drive/folders/1Hlamsi766308LxxTbpirUV6QYh0mwSf3" target="_blank" rel="noopener noreferrer" class="">https://drive.google.com/drive/folders/1Hlamsi766308LxxTbpirUV6QYh0mwSf3</a></p>
+<div style="display:flex;gap:16px;margin-bottom:12px"><a href="/homepage/assets/files/111schdule-e50337cbb93f7d0fbed6033ceda349d3.pdf" download=""><p>請點此下載講義</p></a><a href="/homepage/assets/files/111schdule-e50337cbb93f7d0fbed6033ceda349d3.pdf" target="_blank" rel="noopener noreferrer"><p>全螢幕模式</p></a></div></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/Fudan-Computer-Science/homepage/tree/main/docs/textbook/02-fdhscpp-textbook/11th/advanced_class/index.mdx" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>編輯此頁</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="文件選項卡"><a class="pagination-nav__link pagination-nav__link--prev" href="/homepage/docs/textbook/fdhscpp-textbook/11th/11th_begin/"><div class="pagination-nav__sublabel">上一頁</div><div class="pagination-nav__label">FDCS 11th 初階班講義</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/"><div class="pagination-nav__sublabel">下一頁</div><div class="pagination-nav__label">競程觀念</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#S1" class="table-of-contents__link toc-highlight">1 資訊</a><ul><li><a href="#S1.SS1" class="table-of-contents__link toc-highlight">1.1 地點</a></li><li><a href="#S1.SS2" class="table-of-contents__link toc-highlight">1.2 時間</a></li></ul></li><li><a href="#S2" class="table-of-contents__link toc-highlight">2 教學方式</a><ul><li><a href="#S2.SS1" class="table-of-contents__link toc-highlight">2.1 課程時間安排</a></li><li><a href="#S2.SS2" class="table-of-contents__link toc-highlight">2.2 上課</a></li><li><a href="#S2.SS3" class="table-of-contents__link toc-highlight">2.3 考試</a></li><li><a href="#S2.SS4" class="table-of-contents__link toc-highlight">2.4 作業</a></li><li><a href="#S2.SS5" class="table-of-contents__link toc-highlight">2.5 講義製作方式</a></li><li><a href="#S2.SS6" class="table-of-contents__link toc-highlight">2.6 預計的課程風氣</a></li></ul></li><li><a href="#S3" class="table-of-contents__link toc-highlight">3 必教</a><ul><li><a href="#S3.SS1" class="table-of-contents__link toc-highlight">3.1 分治</a></li><li><a href="#S3.SS2" class="table-of-contents__link toc-highlight">3.2 DP</a></li><li><a href="#S3.SS3" class="table-of-contents__link toc-highlight">3.3 greedy</a></li><li><a href="#S3.SS4" class="table-of-contents__link toc-highlight">3.4 DFS/BFS</a></li><li><a href="#S3.SS5" class="table-of-contents__link toc-highlight">3.5 二分搜</a></li><li><a href="#S3.SS6" class="table-of-contents__link toc-highlight">3.6 應用</a></li><li><a href="#S3.SS7" class="table-of-contents__link toc-highlight">3.7 線段樹/BIT</a></li><li><a href="#S3.SS8" class="table-of-contents__link toc-highlight">3.8 最短路</a></li></ul></li><li><a href="#S4" class="table-of-contents__link toc-highlight">4 選修</a><ul><li><a href="#S4.SS1" class="table-of-contents__link toc-highlight">4.1 矩陣</a></li><li><a href="#S4.SS2" class="table-of-contents__link toc-highlight">4.2 BST</a></li><li><a href="#S4.SS3" class="table-of-contents__link toc-highlight">4.3 字串算法</a></li><li><a href="#S4.SS4" class="table-of-contents__link toc-highlight">4.4 LCA/倍增法</a></li><li><a href="#S4.SS5" class="table-of-contents__link toc-highlight">4.5 Treap</a></li><li><a href="#S4.SS6" class="table-of-contents__link toc-highlight">4.6 DSU</a></li><li><a href="#S4.SS7" class="table-of-contents__link toc-highlight">4.7 最小生成樹</a></li><li><a href="#S4.SS8" class="table-of-contents__link toc-highlight">4.8 單調隊列</a></li><li><a href="#S4.SS9" class="table-of-contents__link toc-highlight">4.9 向量/凸包</a></li><li><a href="#S4.SS10" class="table-of-contents__link toc-highlight">4.10 莫隊</a></li><li><a href="#S4.SS11" class="table-of-contents__link toc-highlight">4.11 整體二分搜(毒)</a></li><li><a href="#S4.SS12" class="table-of-contents__link toc-highlight">4.12 CDQ分治</a></li><li><a href="#S4.SS13" class="table-of-contents__link toc-highlight">4.13 神奇的類二元樹</a></li><li><a href="#S4.SS14" class="table-of-contents__link toc-highlight">4.14 SCC/BCC</a></li></ul></li><li><a href="#S5" class="table-of-contents__link toc-highlight">5 結語</a></li></ul></div></div></div><div style="margin-top:4rem"></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">資源</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/homepage/docs/category/入班考講義/">講義</a></li><li class="footer__item"><a class="footer__link-item" href="/homepage/blog/">部落格</a></li><li class="footer__item"><a href="https://github.com/Fudan-Computer-Science/homepage/tree/main/blog" target="_blank" rel="noopener noreferrer" class="footer__link-item">網站GitHub連結<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">社群</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/Fudan-Computer-Science" target="_blank" rel="noopener noreferrer" class="footer__link-item">Github<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.instagram.com/fdcs__115/" target="_blank" rel="noopener noreferrer" class="footer__link-item">第十五屆IG<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.facebook.com/FDHSCoder/?locale=zh_TW" target="_blank" rel="noopener noreferrer" class="footer__link-item">Facebook 粉專<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">合作單位/學校</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://scint.org/" target="_blank" rel="noopener noreferrer" class="footer__link-item">SCINT 北臺灣資訊學生社群<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.instagram.com/cmioc_32nd/" target="_blank" rel="noopener noreferrer" class="footer__link-item">景美電資32nd<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.instagram.com/fgisc39th/" target="_blank" rel="noopener noreferrer" class="footer__link-item">北一女中資訊研習社第39屆<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 復旦程式設計班, Inc. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>

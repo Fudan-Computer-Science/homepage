@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-TW" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/index" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.9.2">
+<title data-rh="true">競程觀念 | 復旦程式設計班</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://Fudan-Computer-Science.github.io/homepage/img/FDHS_CPP-social-card.jpg"><meta data-rh="true" name="twitter:image" content="https://Fudan-Computer-Science.github.io/homepage/img/FDHS_CPP-social-card.jpg"><meta data-rh="true" property="og:url" content="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/"><meta data-rh="true" property="og:locale" content="zh_TW"><meta data-rh="true" name="docusaurus_locale" content="zh-TW"><meta data-rh="true" name="docsearch:language" content="zh-TW"><meta data-rh="true" name="algolia-site-verification" content="4FAED7C9D2D56335"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="競程觀念 | 復旦程式設計班"><meta data-rh="true" name="description" content="&lt;article"><meta data-rh="true" property="og:description" content="&lt;article"><link data-rh="true" rel="icon" href="/homepage/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/"><link data-rh="true" rel="alternate" href="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/" hreflang="zh-TW"><link data-rh="true" rel="alternate" href="https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/" hreflang="x-default"><link data-rh="true" rel="preconnect" href="https://P2A7UCAY5O-dsn.algolia.net" crossorigin="anonymous"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"講義","item":"https://Fudan-Computer-Science.github.io/homepage/docs/textbook/"},{"@type":"ListItem","position":2,"name":"歷屆講義","item":"https://Fudan-Computer-Science.github.io/homepage/docs/category/歷屆講義"},{"@type":"ListItem","position":3,"name":"第十一屆","item":"https://Fudan-Computer-Science.github.io/homepage/docs/category/第十一屆"},{"@type":"ListItem","position":4,"name":"FDCS 11th 進階班講義","item":"https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"},{"@type":"ListItem","position":5,"name":"競程觀念","item":"https://Fudan-Computer-Science.github.io/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/"}]}</script><link rel="alternate" type="application/rss+xml" href="/homepage/blog/rss.xml" title="復旦程式設計班 RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/homepage/blog/atom.xml" title="復旦程式設計班 Atom Feed">
+
+
+
+
+<link rel="search" type="application/opensearchdescription+xml" title="復旦程式設計班" href="/homepage/opensearch.xml">
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css" integrity="sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM" crossorigin="anonymous"><link rel="stylesheet" href="/homepage/assets/css/styles.a40b7414.css">
+<script src="/homepage/assets/js/runtime~main.da94daf1.js" defer="defer"></script>
+<script src="/homepage/assets/js/main.eb876a5f.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")),document.documentElement.setAttribute("data-theme-choice",t||"system")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/homepage/img/logo.svg"><div role="region" aria-label="跳至主要内容"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">跳至主要内容</a></div><nav aria-label="主導航" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="切換導覽列" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" target="_self" href="/homepage/"><div class="navbar__logo"><img src="/homepage/img/logo.svg" alt="FDCS Logo" class="themedComponent_mlkZ themedComponent--light_NVdE" height="32" width="32"><img src="/homepage/img/logo.svg" alt="FDCS Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU" height="32" width="32"></div><b class="navbar__title text--truncate">FDCS復旦程式設計班</b></a><a class="navbar__item navbar__link" href="/homepage/docs/intro/">介紹</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/homepage/docs/textbook/">講義</a><a href="https://dandanjudge-v2.fdhs.tyc.edu.tw/" target="_self" rel="noopener noreferrer" class="navbar__item navbar__link">旦旦解題網</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a class="navbar__item navbar__link" href="/homepage/Calendar/">行事曆</a><a class="navbar__item navbar__link" href="/homepage/games/">神奇小遊戲(?</a><a href="https://github.com/Fudan-Computer-Science/homepage/tree/main/blog" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="切換淺色/深色模式（當前為system mode）"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><button type="button" class="DocSearch DocSearch-Button" aria-label="搜尋 (Meta+k)" aria-keyshortcuts="Meta+k"><span class="DocSearch-Button-Container"><svg width="20" height="20" class="DocSearch-Search-Icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8" stroke="currentColor" fill="none" stroke-width="1.4"></circle><path d="m21 21-4.3-4.3" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="DocSearch-Button-Placeholder">搜尋</span></span><span class="DocSearch-Button-Keys"></span></button></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="回到頂部" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="文件側邊欄" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/homepage/docs/textbook/"><span title="講義" class="categoryLinkLabel_W154">講義</span></a><button aria-label="收起側邊欄分類 &#x27;講義&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/"><span title="目錄" class="linkLabel_WmDU">目錄</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/textbook/Beginner_textbook/"><span title="入班考講義" class="categoryLinkLabel_W154">入班考講義</span></a><button aria-label="展開側邊欄分類 &#x27;入班考講義&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/演算法講義/"><span title="演算法講義" class="categoryLinkLabel_W154">演算法講義</span></a><button aria-label="展開側邊欄分類 &#x27;演算法講義&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex="0" href="/homepage/docs/category/歷屆講義/"><span title="歷屆講義" class="categoryLinkLabel_W154">歷屆講義</span></a><button aria-label="收起側邊欄分類 &#x27;歷屆講義&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十五屆/"><span title="第十五屆" class="categoryLinkLabel_W154">第十五屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十五屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十四屆/"><span title="第十四屆" class="categoryLinkLabel_W154">第十四屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十四屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十三屆/"><span title="第十三屆" class="categoryLinkLabel_W154">第十三屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十三屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十二屆/"><span title="第十二屆" class="categoryLinkLabel_W154">第十二屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十二屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex="0" href="/homepage/docs/category/第十一屆/"><span title="第十一屆" class="categoryLinkLabel_W154">第十一屆</span></a><button aria-label="收起側邊欄分類 &#x27;第十一屆&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-4 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/11th_begin/"><span title="FDCS 11th 初階班講義" class="linkLabel_WmDU">FDCS 11th 初階班講義</span></a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-4 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"><span title="FDCS 11th 進階班講義" class="categoryLinkLabel_W154">FDCS 11th 進階班講義</span></a><button aria-label="收起側邊欄分類 &#x27;FDCS 11th 進階班講義&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-5 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/cp_concept/"><span title="競程觀念" class="linkLabel_WmDU">競程觀念</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-5 menu__list-item"><a class="menu__link" tabindex="0" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/complexity/"><span title="複雜度" class="linkLabel_WmDU">複雜度</span></a></li></ul></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第十屆/"><span title="第十屆" class="categoryLinkLabel_W154">第十屆</span></a><button aria-label="展開側邊欄分類 &#x27;第十屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-3 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/第九屆/"><span title="第九屆" class="categoryLinkLabel_W154">第九屆</span></a><button aria-label="展開側邊欄分類 &#x27;第九屆&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/歷屆簡報/"><span title="歷屆簡報" class="categoryLinkLabel_W154">歷屆簡報</span></a><button aria-label="展開側邊欄分類 &#x27;歷屆簡報&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/社團講義/"><span title="社團講義" class="categoryLinkLabel_W154">社團講義</span></a><button aria-label="展開側邊欄分類 &#x27;社團講義&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" tabindex="0" href="/homepage/docs/category/網站維護手冊/"><span title="網站維護手冊" class="categoryLinkLabel_W154">網站維護手冊</span></a><button aria-label="展開側邊欄分類 &#x27;網站維護手冊&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="頁面路徑"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="主頁面" class="breadcrumbs__link" href="/homepage/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/textbook/"><span>講義</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/category/歷屆講義/"><span>歷屆講義</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/category/第十一屆/"><span>第十一屆</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"><span>FDCS 11th 進階班講義</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">競程觀念</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">本頁導覽</button></div><div class="theme-doc-markdown markdown"><header><h1>競程觀念</h1></header><article class="ltx_document">
+
+<div class="ltx_authors">
+<span class="ltx_creator ltx_role_author">
+<span class="ltx_personname">進階教學組
+</span></span></div>
+
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:149:1-0:149:11"></div>
+
+<div class="ltx_pagination ltx_role_newpage" data-sourcepos="0:154:1-0:154:11"></div>
+<section id="S1" class="ltx_section" data-sourcepos="0:158:1-0:158:15">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:158:1-0:158:15"><span class="ltx_tag ltx_tag_section">1 </span>賽制介紹</h2>
+
+<div id="S1.p1" class="ltx_para" data-sourcepos="0:160:1-0:168:13">
+<table id="S1.p1.1" class="ltx_tabular ltx_centering ltx_guessed_headers ltx_align_middle">
+<thead class="ltx_thead">
+<tr id="S1.p1.1.1" class="ltx_tr">
+<th id="S1.p1.1.1.1" class="ltx_td ltx_nopad ltx_align_left ltx_th ltx_th_column ltx_th_row ltx_border_l ltx_border_rr ltx_border_t"><svg height="24.92" overflow="visible" version="1.1" width="41.52"><g transform="translate(0,24.92) scale(1,-1)"><path style="--ltx-stroke-color:#000000;" d="M 0,24.92 41.52,0" stroke="#000000" stroke-width="0.4"></path><g class="ltx_svg_fog" transform="translate(0,0)"><g transform="translate(0,12.46) scale(1,-1)"><foreignObject height="12.46" overflow="visible" width="20.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S1.pic1.1" class="ltx_inline-block">
+<span id="S1.pic1.1.1" class="ltx_inline-block ltx_align_left">
+<span id="S1.pic1.1.1.1" class="ltx_p">賽制</span>
+</span>
+</span></span></span></foreignObject></g></g><g class="ltx_svg_fog" transform="translate(20.76,12.46)"><g transform="translate(0,12.46) scale(1,-1)"><foreignObject height="12.46" overflow="visible" width="20.76"><span class="ltx_foreignobject_container"><span class="ltx_foreignobject_content">
+<span id="S1.pic1.2" class="ltx_inline-block">
+<span id="S1.pic1.2.1" class="ltx_inline-block ltx_align_right">
+<span id="S1.pic1.2.1.1" class="ltx_p">特性</span>
+</span>
+</span></span></span></foreignObject></g></g></g></svg></th>
+<th id="S1.p1.1.1.2" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_r ltx_border_t">賽中評測</th>
+<th id="S1.p1.1.1.3" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_r ltx_border_t">　排名</th>
+<th id="S1.p1.1.1.4" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_r ltx_border_t">懲罰(penaty)</th>
+<th id="S1.p1.1.1.5" class="ltx_td ltx_align_center ltx_th ltx_th_column ltx_border_r ltx_border_t">比賽、考試</th></tr>
+</thead>
+<tbody class="ltx_tbody">
+<tr id="S1.p1.1.2" class="ltx_tr">
+<th id="S1.p1.1.2.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_l ltx_border_rr ltx_border_t">ACM</th>
+<td id="S1.p1.1.2.2" class="ltx_td ltx_align_center ltx_border_r ltx_border_t"><math id="S1.m1" class="ltx_Math" data-sourcepos="0:164:21-0:164:21" alttext="\checkmark" display="inline" intent=":literal"><mi mathvariant="normal">✓</mi></math></td>
+<td id="S1.p1.1.2.3" class="ltx_td ltx_align_center ltx_border_r ltx_border_t"><math id="S1.m2" class="ltx_Math" data-sourcepos="0:164:34-0:164:34" alttext="\checkmark" display="inline" intent=":literal"><mi mathvariant="normal">✓</mi></math></td>
+<td id="S1.p1.1.2.4" class="ltx_td ltx_align_center ltx_border_r ltx_border_t"><math id="S1.m3" class="ltx_Math" data-sourcepos="0:164:47-0:164:47" alttext="\checkmark" display="inline" intent=":literal"><mi mathvariant="normal">✓</mi></math></td>
+<td id="S1.p1.1.2.5" class="ltx_td ltx_align_center ltx_border_r ltx_border_t"><a href="https://codeforces.com/" title="" class="ltx_ref ltx_href" data-sourcepos="0:164:93-0:164:93">codeforces</a></td></tr>
+<tr id="S1.p1.1.3" class="ltx_tr">
+<th id="S1.p1.1.3.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_l ltx_border_rr ltx_border_t">OI</th>
+<td id="S1.p1.1.3.2" class="ltx_td ltx_align_center ltx_border_r ltx_border_t">✘</td>
+<td id="S1.p1.1.3.3" class="ltx_td ltx_align_center ltx_border_r ltx_border_t">✘</td>
+<td id="S1.p1.1.3.4" class="ltx_td ltx_align_center ltx_border_r ltx_border_t">✘</td>
+<td id="S1.p1.1.3.5" class="ltx_td ltx_align_center ltx_border_r ltx_border_t"><a href="https://apcs.csie.ntnu.edu.tw/" title="" class="ltx_ref ltx_href" data-sourcepos="0:165:98-0:165:98">APCS</a></td></tr>
+<tr id="S1.p1.1.4" class="ltx_tr">
+<th id="S1.p1.1.4.1" class="ltx_td ltx_align_left ltx_th ltx_th_row ltx_border_b ltx_border_l ltx_border_rr ltx_border_t">IOI</th>
+<td id="S1.p1.1.4.2" class="ltx_td ltx_align_center ltx_border_b ltx_border_r ltx_border_t"><math id="S1.m4" class="ltx_Math" data-sourcepos="0:166:21-0:166:21" alttext="\checkmark" display="inline" intent=":literal"><mi mathvariant="normal">✓</mi></math></td>
+<td id="S1.p1.1.4.3" class="ltx_td ltx_align_center ltx_border_b ltx_border_r ltx_border_t"><math id="S1.m5" class="ltx_Math" data-sourcepos="0:166:25-0:166:32" alttext="\Delta" display="inline" intent=":literal"><mi mathvariant="normal">Δ</mi></math></td>
+<td id="S1.p1.1.4.4" class="ltx_td ltx_align_center ltx_border_b ltx_border_r ltx_border_t">✘</td>
+<td id="S1.p1.1.4.5" class="ltx_td ltx_align_center ltx_border_b ltx_border_r ltx_border_t">TOI</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="S2" class="ltx_section" data-sourcepos="0:180:1-0:180:17">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:180:1-0:180:17"><span class="ltx_tag ltx_tag_section">2 </span>需掌握的知識</h2>
+
+<section id="S2.SS1" class="ltx_subsection" data-sourcepos="0:182:1-0:182:18">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:182:1-0:182:18"><span class="ltx_tag ltx_tag_subsection">2.1 </span>APCS</h3>
+
+<div id="S2.SS1.p1" class="ltx_para" data-sourcepos="0:184:1-0:201:16">
+<ol id="S2.I1" class="ltx_enumerate" data-sourcepos="0:184:1-0:201:16">
+<li id="S2.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:185:12-0:185:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S2.I1.i1.p1" class="ltx_para" data-sourcepos="0:185:12-0:185:12">
+<p id="S2.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:185:12-0:185:12">初階班的所有東西</p>
+</div></li>
+<li id="S2.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:186:12-0:186:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S2.I1.i2.p1" class="ltx_para" data-sourcepos="0:186:12-0:186:12">
+<p id="S2.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:186:12-0:186:12">函數呼叫與遞迴</p>
+</div></li>
+<li id="S2.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:187:12-0:187:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S2.I1.i3.p1" class="ltx_para" data-sourcepos="0:187:12-0:187:12">
+<p id="S2.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:187:12-0:187:12">基礎資料結構</p>
+<ul id="S2.I1.i3.I1" class="ltx_itemize" data-sourcepos="0:188:1-0:193:22">
+<li id="S2.I1.i3.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:189:20-0:189:20"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i3.I1.i1.p1" class="ltx_para" data-sourcepos="0:189:20-0:189:20">
+<p id="S2.I1.i3.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:189:20-0:189:20">queues</p>
+</div></li>
+<li id="S2.I1.i3.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:190:20-0:190:20"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i3.I1.i2.p1" class="ltx_para" data-sourcepos="0:190:20-0:190:20">
+<p id="S2.I1.i3.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:190:20-0:190:20">stacks</p>
+</div></li>
+<li id="S2.I1.i3.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:191:20-0:191:20"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i3.I1.i3.p1" class="ltx_para" data-sourcepos="0:191:20-0:191:20">
+<p id="S2.I1.i3.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:191:20-0:191:20">tree</p>
+</div></li>
+<li id="S2.I1.i3.I1.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:192:20-0:192:20"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i3.I1.i4.p1" class="ltx_para" data-sourcepos="0:192:20-0:192:20">
+<p id="S2.I1.i3.I1.i4.p1.1" class="ltx_p" data-sourcepos="0:192:20-0:192:20">graph</p>
+</div></li>
+</ul>
+</div></li>
+<li id="S2.I1.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:194:12-0:194:12"><span class="ltx_tag ltx_tag_item">4.</span> 
+<div id="S2.I1.i4.p1" class="ltx_para" data-sourcepos="0:194:12-0:194:12">
+<p id="S2.I1.i4.p1.1" class="ltx_p" data-sourcepos="0:194:12-0:194:12">基礎演算法</p>
+<ul id="S2.I1.i4.I1" class="ltx_itemize" data-sourcepos="0:195:1-0:200:18">
+<li id="S2.I1.i4.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:196:16-0:196:16"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i4.I1.i1.p1" class="ltx_para" data-sourcepos="0:196:16-0:196:16">
+<p id="S2.I1.i4.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:196:16-0:196:16">sorting</p>
+</div></li>
+<li id="S2.I1.i4.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:197:16-0:197:16"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i4.I1.i2.p1" class="ltx_para" data-sourcepos="0:197:16-0:197:16">
+<p id="S2.I1.i4.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:197:16-0:197:16">searching</p>
+</div></li>
+<li id="S2.I1.i4.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:198:16-0:198:16"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i4.I1.i3.p1" class="ltx_para" data-sourcepos="0:198:16-0:198:16">
+<p id="S2.I1.i4.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:198:16-0:198:16">greedy</p>
+</div></li>
+<li id="S2.I1.i4.I1.i4" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:199:16-0:199:16"><span class="ltx_tag ltx_tag_item">•</span> 
+<div id="S2.I1.i4.I1.i4.p1" class="ltx_para" data-sourcepos="0:199:16-0:199:16">
+<p id="S2.I1.i4.I1.i4.p1.1" class="ltx_p" data-sourcepos="0:199:16-0:199:16">dynamic programming</p>
+</div></li>
+</ul>
+</div></li>
+</ol>
+</div>
+</section>
+<section id="S2.SS2" class="ltx_subsection" data-sourcepos="0:208:1-0:208:21">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:208:1-0:208:21"><span class="ltx_tag ltx_tag_subsection">2.2 </span>IOI/TOI</h3>
+
+<div id="S2.SS2.p1" class="ltx_para" data-sourcepos="0:209:2-0:209:2">
+<p id="S2.SS2.p1.1" class="ltx_p" data-sourcepos="0:209:2-0:209:2">這個就什麼都不嫌多，
+因為可能有些人的目標不是這個，
+所以就有興趣的再來找我，
+我可以請學長教我們。</p>
+</div>
+</section>
+</section>
+<section id="S3" class="ltx_section" data-sourcepos="0:214:1-0:214:20">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:214:1-0:214:20"><span class="ltx_tag ltx_tag_section">3 </span>團體必賽的工作分配</h2>
+
+<div id="S3.p1" class="ltx_para" data-sourcepos="0:215:2-0:215:2">
+<p id="S3.p1.1" class="ltx_p" data-sourcepos="0:215:2-0:215:2">如果是要比<a href="https://contest.cc.ntu.edu.tw/npsc2021/" title="" class="ltx_ref ltx_href" data-sourcepos="0:215:58-0:215:58">NPSC</a>或著是<a href="https://www.tw-ytp.org/" title="" class="ltx_ref ltx_href" data-sourcepos="0:215:96-0:215:96">YTP</a>這類需要組隊的比賽時，
+分工就會變得很重要，
+借用<a href="https://hackmd.io/HAShR4J-Q7yhRWboqvLPJA?view" title="" class="ltx_ref ltx_href" data-sourcepos="0:217:63-0:217:63">前一屆的整理</a>，
+通常會需要有
+<br class="ltx_break" data-sourcepos="0:219:7-0:219:7"></p>
+<ol id="S3.I1" class="ltx_enumerate" data-sourcepos="0:219:1-0:223:16">
+<li id="S3.I1.i1" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:220:12-0:220:12"><span class="ltx_tag ltx_tag_item">1.</span> 
+<div id="S3.I1.i1.p1" class="ltx_para" data-sourcepos="0:220:12-0:220:12">
+<p id="S3.I1.i1.p1.1" class="ltx_p" data-sourcepos="0:220:12-0:220:12">一個打code的人</p>
+</div></li>
+<li id="S3.I1.i2" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:221:12-0:221:12"><span class="ltx_tag ltx_tag_item">2.</span> 
+<div id="S3.I1.i2.p1" class="ltx_para" data-sourcepos="0:221:12-0:221:12">
+<p id="S3.I1.i2.p1.1" class="ltx_p" data-sourcepos="0:221:12-0:221:12">一個算數學的人</p>
+</div></li>
+<li id="S3.I1.i3" class="ltx_item" style="list-style-type:none;" data-sourcepos="0:222:12-0:222:12"><span class="ltx_tag ltx_tag_item">3.</span> 
+<div id="S3.I1.i3.p1" class="ltx_para" data-sourcepos="0:222:12-0:222:12">
+<p id="S3.I1.i3.p1.1" class="ltx_p" data-sourcepos="0:222:12-0:222:12">一個通靈的人</p>
+</div></li>
+</ol>
+</div>
+<section id="S3.SS1" class="ltx_subsection" data-sourcepos="0:225:1-0:225:28">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:225:1-0:225:28"><span class="ltx_tag ltx_tag_subsection">3.1 </span>打<span id="S3.SS1.2" class="ltx_text ltx_font_bold">code</span></h3>
+
+<div id="S3.SS1.p1" class="ltx_para" data-sourcepos="0:226:2-0:226:2">
+<p id="S3.SS1.p1.1" class="ltx_p" data-sourcepos="0:226:2-0:226:2">就需要把抽象的解題方式化為具體的程式碼，
+通常打字速度要足夠快，
+大概<math id="S3.SS1.p1.m1" class="ltx_Math" data-sourcepos="0:228:5-0:228:10" alttext="6,70" display="inline" intent=":literal"><mrow><mn>6</mn><mo>,</mo><mn>70</mn></mrow></math>左右應該就足以應付了。
+在打code的時候要盡量的讓其他人能夠看懂，
+所以對於一些地方可能需要著墨一下，
+像是<span id="S3.SS1.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:231:17-0:231:17">函式化編程</span>抑或是<span id="S3.SS1.p1.1.2" class="ltx_text ltx_font_bold" data-sourcepos="0:231:33-0:231:33">變數名稱</span>還有<span id="S3.SS1.p1.1.3" class="ltx_text ltx_font_bold" data-sourcepos="0:231:47-0:231:47">宏樣式</span>，
+都需要先跟隊友討論過，
+確保在比賽的時候不會出現問題。</p>
+</div>
+</section>
+<section id="S3.SS2" class="ltx_subsection" data-sourcepos="0:235:1-0:235:17">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:235:1-0:235:17"><span class="ltx_tag ltx_tag_subsection">3.2 </span>算數學</h3>
+
+<div id="S3.SS2.p1" class="ltx_para" data-sourcepos="0:236:2-0:236:2">
+<p id="S3.SS2.p1.1" class="ltx_p" data-sourcepos="0:236:2-0:236:2">對於每一個比賽，
+通常都會有數論題，
+算數學的就是需要把數論題解決，
+無論是觀察性質亦或是簡化計算，
+都可以由算數學的來完成，
+有時候也可以透過一些數學的公式抑或是證明來讓複雜度減少。</p>
+</div>
+</section>
+<section id="S3.SS3" class="ltx_subsection" data-sourcepos="0:243:1-0:243:16">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:243:1-0:243:16"><span class="ltx_tag ltx_tag_subsection">3.3 </span>通靈</h3>
+
+<div id="S3.SS3.p1" class="ltx_para" data-sourcepos="0:244:2-0:244:2">
+<p id="S3.SS3.p1.1" class="ltx_p" data-sourcepos="0:244:2-0:244:2">比賽時，
+常常會出現一些優美的做法，
+可能可以一下子讓複雜度下降一個量級，
+從<math id="S3.SS3.p1.m1" class="ltx_Math" data-sourcepos="0:247:4-0:247:9" alttext="NA0\%" display="inline" intent=":literal"><mrow><mi>N</mi><mo>⁢</mo><mi>A</mi><mo>⁢</mo><mrow><mn>0</mn><mo>%</mo></mrow></mrow></math>直接變<math id="S3.SS3.p1.m2" class="ltx_Math" data-sourcepos="0:247:14-0:247:21" alttext="AC100\%" display="inline" intent=":literal"><mrow><mi>A</mi><mo>⁢</mo><mi>C</mi><mo>⁢</mo><mrow><mn>100</mn><mo>%</mo></mrow></mrow></math>，
+這就是通靈的工作，
+他需要想出題目的解法，
+然後把他表示給數學家，
+確認正確性以後再交給coder打出來。
+可能需要比較天馬行空一些，
+抑或著練過了許多題目，
+可以快速的抓出題目的特性。</p>
+</div>
+</section>
+</section>
+<section id="S4" class="ltx_section" data-sourcepos="0:256:1-0:256:18">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:256:1-0:256:18"><span class="ltx_tag ltx_tag_section">4 </span>如何debug</h2>
+
+<section id="S4.SS1" class="ltx_subsection" data-sourcepos="0:257:1-0:257:19">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:257:1-0:257:19"><span class="ltx_tag ltx_tag_subsection">4.1 </span>黃色鴨鴨法</h3>
+
+<div id="S4.SS1.p1" class="ltx_para" data-sourcepos="0:258:2-0:258:2">
+<p id="S4.SS1.p1.1" class="ltx_p" data-sourcepos="0:258:2-0:258:2">如同字面意思，
+你可以想像自己面前有一個黃色鴨鴨，
+就對鴨鴨講述你的解法和每個code區間的作用，
+不用擔心講的很爛，
+黃色鴨鴨很有包容心的。</p>
+</div>
+<div id="S4.SS1.p2" class="ltx_para" data-sourcepos="0:264:2-0:264:2">
+<p id="S4.SS1.p2.1" class="ltx_p" data-sourcepos="0:264:2-0:264:2">使用黃色鴨鴨法可以讓你重新整理自己的思緒，
+跟費曼學習法有一曲同工之妙，
+只要熟練掌握，
+相信無論在哪裡都會很實用的。</p>
+</div>
+</section>
+<section id="S4.SS2" class="ltx_subsection" data-sourcepos="0:269:1-0:269:18">
+<h3 class="ltx_title ltx_title_subsection" data-sourcepos="0:269:1-0:269:18"><span class="ltx_tag ltx_tag_subsection">4.2 </span>追蹤變數</h3>
+
+<div id="S4.SS2.p1" class="ltx_para" data-sourcepos="0:270:2-0:270:2">
+<p id="S4.SS2.p1.1" class="ltx_p" data-sourcepos="0:270:2-0:270:2">你可以把程式的變數輸出出來看是否符合正確的過程，
+如果發現錯誤你就可以開始<span id="S4.SS2.p1.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:271:25-0:271:25">二分搜</span>錯誤的地方，
+這通常花費的時間比較多一些，</p>
+</div>
+<div id="S4.SS2.p2" class="ltx_para" data-sourcepos="0:274:2-0:274:2">
+<p id="S4.SS2.p2.1" class="ltx_p" data-sourcepos="0:274:2-0:274:2">為了節省時間，
+你可以把輸出變成一個函式。
+不過這需要用到<span id="S4.SS2.p2.1.1" class="ltx_text ltx_font_bold" data-sourcepos="0:276:25-0:276:25">template</span>，
+所以就先放到以後了。</p>
+</div>
+</section>
+</section>
+<section id="S5" class="ltx_section" data-sourcepos="0:280:1-0:280:15">
+<h2 class="ltx_title ltx_title_section" data-sourcepos="0:280:1-0:280:15"><span class="ltx_tag ltx_tag_section">5 </span>引用文章</h2>
+
+<div id="S5.p1" class="ltx_para" data-sourcepos="0:281:76-0:281:76">
+<p id="S5.p1.1" class="ltx_p" data-sourcepos="0:281:76-0:281:76"><a href="https://zhuanlan.zhihu.com/p/129311302" title="" class="ltx_ref ltx_href" data-sourcepos="0:281:76-0:281:76">编程比赛三大赛制介绍（ACM赛制、OI赛制、IOI赛制）</a>
+<br class="ltx_break" data-sourcepos="0:282:6-0:282:6"><a href="https://web.ntnu.edu.tw/~algo/Activity.html" title="" class="ltx_ref ltx_href" data-sourcepos="0:282:1-0:282:58">演算法筆記</a></p>
+</div>
+</section>
+</article>
+<!-- -->
+<p><a href="https://drive.google.com/drive/folders/1Hlamsi766308LxxTbpirUV6QYh0mwSf3" target="_blank" rel="noopener noreferrer" class="">https://drive.google.com/drive/folders/1Hlamsi766308LxxTbpirUV6QYh0mwSf3</a></p>
+<div style="display:flex;gap:16px;margin-bottom:12px"><a href="/homepage/assets/files/cp_concept-ca902bd9ad1827a92ac2963124508659.pdf" download=""><p>請點此下載講義</p></a><a href="/homepage/assets/files/cp_concept-ca902bd9ad1827a92ac2963124508659.pdf" target="_blank" rel="noopener noreferrer"><p>全螢幕模式</p></a></div></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/Fudan-Computer-Science/homepage/tree/main/docs/textbook/02-fdhscpp-textbook/11th/advanced_class/00-cp_concept/index.mdx" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>編輯此頁</a></div><div class="col lastUpdated_JAkA"></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="文件選項卡"><a class="pagination-nav__link pagination-nav__link--prev" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/"><div class="pagination-nav__sublabel">上一頁</div><div class="pagination-nav__label">FDCS 11th 進階班講義</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/homepage/docs/textbook/fdhscpp-textbook/11th/advanced_class/complexity/"><div class="pagination-nav__sublabel">下一頁</div><div class="pagination-nav__label">複雜度</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#S1" class="table-of-contents__link toc-highlight">1 賽制介紹</a></li><li><a href="#S2" class="table-of-contents__link toc-highlight">2 需掌握的知識</a><ul><li><a href="#S2.SS1" class="table-of-contents__link toc-highlight">2.1 APCS</a></li><li><a href="#S2.SS2" class="table-of-contents__link toc-highlight">2.2 IOI/TOI</a></li></ul></li><li><a href="#S3" class="table-of-contents__link toc-highlight">3 團體必賽的工作分配</a><ul><li><a href="#S3.SS1" class="table-of-contents__link toc-highlight">3.1 打code</a></li><li><a href="#S3.SS2" class="table-of-contents__link toc-highlight">3.2 算數學</a></li><li><a href="#S3.SS3" class="table-of-contents__link toc-highlight">3.3 通靈</a></li></ul></li><li><a href="#S4" class="table-of-contents__link toc-highlight">4 如何debug</a><ul><li><a href="#S4.SS1" class="table-of-contents__link toc-highlight">4.1 黃色鴨鴨法</a></li><li><a href="#S4.SS2" class="table-of-contents__link toc-highlight">4.2 追蹤變數</a></li></ul></li><li><a href="#S5" class="table-of-contents__link toc-highlight">5 引用文章</a></li></ul></div></div></div><div style="margin-top:4rem"></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">資源</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/homepage/docs/category/入班考講義/">講義</a></li><li class="footer__item"><a class="footer__link-item" href="/homepage/blog/">部落格</a></li><li class="footer__item"><a href="https://github.com/Fudan-Computer-Science/homepage/tree/main/blog" target="_blank" rel="noopener noreferrer" class="footer__link-item">網站GitHub連結<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">社群</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/Fudan-Computer-Science" target="_blank" rel="noopener noreferrer" class="footer__link-item">Github<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.instagram.com/fdcs__115/" target="_blank" rel="noopener noreferrer" class="footer__link-item">第十五屆IG<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.facebook.com/FDHSCoder/?locale=zh_TW" target="_blank" rel="noopener noreferrer" class="footer__link-item">Facebook 粉專<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">合作單位/學校</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://scint.org/" target="_blank" rel="noopener noreferrer" class="footer__link-item">SCINT 北臺灣資訊學生社群<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.instagram.com/cmioc_32nd/" target="_blank" rel="noopener noreferrer" class="footer__link-item">景美電資32nd<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.instagram.com/fgisc39th/" target="_blank" rel="noopener noreferrer" class="footer__link-item">北一女中資訊研習社第39屆<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 復旦程式設計班, Inc. Built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>
