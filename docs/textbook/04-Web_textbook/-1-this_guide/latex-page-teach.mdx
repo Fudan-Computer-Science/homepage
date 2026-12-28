@@ -5,10 +5,39 @@ description: ''
 ---
 
 因為直接在 docusaurus 裡裝 LaTeX 編譯器太大了，目前的實踐方案如下
-通過 `LaTeXML` 將 $\LaTeX$ 轉換成 `html`
+通過 `LaTeXML` 將 $\LaTeX$ 轉換成 `html` (https://latexml.rs/editor)
 然後使用將該 `html` 放到你想要放的目錄
 在本專案根目錄(或者子目錄)執行 `npm run latexml-clean <該html的路徑>`
 然後就會產出
 - `./index-clean.html`
 - `./index.mdx`
 
+若未安裝 `bbding` 可考慮以下方案
+```tex
+% \usepackage{bbding} %打勾叉
+\usepackage{pifont}
+\newcommand{\Checkmark}{\ding{52}}
+\newcommand{\XSolid}{\ding{55}}
+\newcommand{\XSolidBrush}{\ding{56}}
+```
+
+若遇到圖形跑版問題可參考以下方案
+```tex
+\usepackage{tikzset}
+
+\tikzset{Decision_shape/.style={
+    trapezium, draw, 
+    trapezium left angle=60,
+    trapezium right angle=-60,
+    trapezium stretches=true % 關鍵
+}}
+
+% 其他範例
+\tikzset{
+  startstop/.style={rectangle, rounded corners, minimum width=3cm, minimum height=1cm, align=center, text=white, draw=black, fill=group_color_1, text width=3cm, inner ysep=6pt},
+  io/.style={trapezium, trapezium left angle=70, trapezium right angle=110, minimum width=3cm, minimum height=1cm, align=center, draw=black, fill=group_color_2, text width=3cm, inner ysep=6pt, trapezium stretches=true},
+  process/.style={rectangle, minimum width=3cm, minimum height=1cm, align=center, draw=black, fill=group_color_3, text width=3cm, inner ysep=6pt},
+  decision/.style={Decision_shape, minimum width=3cm, minimum height=1cm, align=center, draw=black, fill=group_color_4, text width=3.2cm, inner ysep=8pt, inner xsep=4pt},
+  arrow/.style={thick,->,>=stealth}
+}
+```
